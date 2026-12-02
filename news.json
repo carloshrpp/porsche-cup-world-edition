@@ -1,7 +1,138 @@
 {
   "season": 2027,
-  "revision": 1,
+  "revision": 2,
   "articles": [
+    {
+      "id": "PCWE-PRE-2027-04",
+      "date": "2027-02-11",
+      "title": "O brasileiro #9 diante do primeiro desafio mundial",
+      "subtitle": "A estreia profissional do brasileiro será acompanhada de perto.",
+      "category": "Análises",
+      "asset": "assets/pcwe-preseason-04.jpg",
+      "image": "assets/pcwe-preseason-04.jpg",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Jaap van Lagen"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard"
+      ],
+      "gps": [
+        0
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Pré-temporada"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Carlos Prestes chega à abertura do campeonato com a KÜS Team75 Bernhard, ao lado de Jaap van Lagen. O estreante vindo dos simuladores ainda precisa demonstrar seu ritmo em competição. A expectativa da imprensa brasileira é de acompanhar sua evolução ao longo da temporada, sem antecipar resultados. O primeiro GP será a oportunidade de transformar preparação em experiência competitiva. A fotografia é promocional."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-PRE-2027-03",
+      "date": "2027-02-10",
+      "title": "Vinte pilotos, um objetivo: escrever história",
+      "subtitle": "A temporada inaugural coloca experiência e juventude frente a frente.",
+      "category": "Análises",
+      "asset": "assets/pcwe-preseason-03.jpg",
+      "image": "assets/pcwe-preseason-03.jpg",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Alessandro Ghiretti",
+        "Flynt Schuring",
+        "Harri Jones",
+        "Robert de Haan"
+      ],
+      "teams": [],
+      "gps": [
+        0
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Pré-temporada"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O grid inaugural da PCWE reúne dez equipes e vinte pilotos. Alessandro Ghiretti, Flynt Schuring, Harri Jones e Robert de Haan estão entre os nomes a acompanhar na abertura. A experiência dos especialistas em Porsche Cup terá de conviver com a adaptação dos demais competidores. Com todos ainda sem pontos, o primeiro fim de semana estabelecerá as referências iniciais do campeonato. A imagem é uma composição promocional do grid, não um registro dos testes privados."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-PRE-2027-02",
+      "date": "2027-02-09",
+      "title": "Manthey chega ao Bahrein sob os holofotes",
+      "subtitle": "A dupla e o projeto técnico concentram as atenções antes da estreia.",
+      "category": "Equipes",
+      "asset": "assets/pcwe-preseason-02.jpg",
+      "image": "assets/pcwe-preseason-02.jpg",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Fernando Alonso",
+        "Larry ten Voorde"
+      ],
+      "teams": [
+        "Manthey Racing"
+      ],
+      "gps": [
+        0
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Pré-temporada"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fernando Alonso e Larry ten Voorde formam uma das duplas mais aguardadas da temporada inaugural. A presença de Adrian Newey no projeto amplia as expectativas em torno da Manthey. Ten Voorde surge como referência editorial pela experiência em copas Porsche; Alonso acrescenta experiência em diferentes categorias. Nada disso confirma a competitividade do carro: a equipe ainda precisa demonstrar sua força na pista. A fotografia é de apresentação promocional."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-PRE-2027-01",
+      "date": "2027-02-08",
+      "title": "Bahrein: o silêncio antes da tempestade",
+      "subtitle": "A preparação terminou, mas a ordem competitiva continua em aberto.",
+      "category": "Análises",
+      "asset": "assets/pcwe-preseason-01.jpg",
+      "image": "assets/pcwe-preseason-01.jpg",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [
+        0
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Pré-temporada"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Os testes privados da Porsche Cup World Edition foram encerrados no Bahrein. Sem tempos ou telemetria divulgados, a hierarquia competitiva permanece desconhecida. A primeira classificação será a oportunidade de observar as equipes sob as mesmas condições competitivas. O gerenciamento dos pneus e a consistência poderão definir o rumo da etapa inaugural. As imagens que acompanham esta cobertura são ilustrativas e não registram as sessões privadas."
+        }
+      ]
+    },
     {
       "id": "testes",
       "date": "2027-02-04",
