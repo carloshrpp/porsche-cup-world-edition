@@ -1,0 +1,19 @@
+PCWE 2027 — V17.0 | PRIMEIRA VERSÃO OFICIAL DO SITE
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Faça uma cópia de segurança do repositório atual.
+2. Extraia o ZIP e envie index.html, championship.json, news.json, drivers.json e a pasta assets/ para a raiz do repositório público. Mantenha os caminhos relativos intactos. Não envie este guia se não desejar.
+3. Esta edição contém o estado inicial ANTES da pré-temporada. Não substitua arquivos de uma temporada já em andamento sem fazer a cópia e reconciliar os resultados.
+4. Em Settings > Pages, configure a branch e a pasta raiz, caso ainda não estejam configuradas. Aguarde o deploy do GitHub e confira o site público.
+
+ATUALIZAÇÕES
+- championship.json: calendário (24 arrays na ordem oficial), results (objeto por etapa, sessão), gallery (lista de fotos oficiais). Exemplo de sessão: results["1"]["corrida"] = {"rows":[{"pos":1,"no":"09","driver":"Carlos Prestes","team":"KÜS Team75 Bernhard","points":25,"laps":15,"time":"40:00"}],"notes":[],"status":"Homologado"}. Exemplo meramente ilustrativo, NÃO corresponde a resultado homologado. Não inserir até receber dados oficiais. Sessões: tl1, tl2, classificacao, grid, voltas-rapidas, corrida.
+- gallery: cada foto tem id, title, url (ex.: assets/fotos/gp01-foto01.webp), gp (número da etapa), team (se aplicável), drivers (lista de nomes oficiais), season:2027, preview:false. Adicione as imagens ao repositório antes da atualização do JSON.
+- news.json: lista articles, com os nove artigos aprovados. Use o editor local em #/redacao para importar, editar e exportar; ele não publica automaticamente. Novas fotos podem ser caminhos relativos em image ou imagens incorporadas pelo editor. Preserve os assets de lançamento já existentes.
+- drivers.json: roster e biographies. Alterações de identidade, equipe ou retrato exigem cuidado: os retratos e cores usam nomes como chaves. Não altere o grid sem atualizar essas referências.
+- Após cada GP, publique championship.json e news.json juntos, quando houver mudanças nos dois. Revise os arquivos antes de fazer commit. Nunca envie o universo privado, contratos, salários ou backups completos ao GitHub.
+- index.html: só precisa mudar em ajustes de estrutura/funcionalidade. O arquivo no ZIP busca os JSONs quando servido via HTTP(S). A abertura local por file:// utiliza o conteúdo inicial incorporado; para testar os dados externos é necessário um servidor HTTP. Se um JSON falhar, o site mostra aviso e usa a cópia inicial disponível.
+- O editor é uma ferramenta local de preparação de conteúdo, não um painel autenticado: não insira informações confidenciais.
+
+OBSERVAÇÕES
+Projeto de simulação independente. Matérias e autoria jornalística são fictícias. Galeria e resultados começam vazios; os troféus permanecem somente na matéria. O logo Brembo conserva o link externo da edição anterior, com fallback textual. As capacidades dos circuitos continuam a confirmar. Os mapas e fichas técnicas foram preservados, sem nova homologação dos traçados dos mods.

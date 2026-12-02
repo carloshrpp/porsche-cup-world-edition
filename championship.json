@@ -1,0 +1,224 @@
+{
+  "season": 2027,
+  "revision": 1,
+  "results": {},
+  "gallery": [],
+  "calendar": [
+    [
+      "Bahrein",
+      "Bahrain International Circuit",
+      "BH",
+      "21/02",
+      "18:00",
+      "Asia/Bahrain",
+      ""
+    ],
+    [
+      "Austrália",
+      "Mount Panorama / Bathurst",
+      "AU",
+      "07/03",
+      "14:00",
+      "Australia/Sydney",
+      ""
+    ],
+    [
+      "Flórida",
+      "Sebring International Raceway",
+      "US",
+      "21/03",
+      "15:00",
+      "America/New_York",
+      ""
+    ],
+    [
+      "Emilia-Romagna",
+      "Imola",
+      "IT",
+      "04/04",
+      "15:00",
+      "Europe/Rome",
+      ""
+    ],
+    [
+      "Portugal",
+      "Portimão",
+      "PT",
+      "18/04",
+      "15:00",
+      "Europe/Lisbon",
+      ""
+    ],
+    [
+      "Azerbaijão",
+      "Baku City Circuit",
+      "AZ",
+      "25/04",
+      "15:00",
+      "Asia/Baku",
+      ""
+    ],
+    [
+      "Alemanha",
+      "Hockenheimring",
+      "DE",
+      "09/05",
+      "15:00",
+      "Europe/Berlin",
+      ""
+    ],
+    [
+      "Mônaco",
+      "Monte Carlo",
+      "MC",
+      "16/05",
+      "15:00",
+      "Europe/Monaco",
+      ""
+    ],
+    [
+      "Canadá",
+      "Circuit Gilles-Villeneuve",
+      "CA",
+      "30/05",
+      "14:00",
+      "America/Toronto",
+      ""
+    ],
+    [
+      "França",
+      "Le Mans",
+      "FR",
+      "13/06",
+      "16:00",
+      "Europe/Paris",
+      ""
+    ],
+    [
+      "Áustria",
+      "Red Bull Ring",
+      "AT",
+      "27/06",
+      "15:00",
+      "Europe/Vienna",
+      ""
+    ],
+    [
+      "Grã-Bretanha",
+      "Silverstone",
+      "GB",
+      "04/07",
+      "15:00",
+      "Europe/London",
+      ""
+    ],
+    [
+      "Brasil",
+      "Interlagos",
+      "BR",
+      "18/07",
+      "14:00",
+      "America/Sao_Paulo",
+      ""
+    ],
+    [
+      "Bélgica",
+      "Spa-Francorchamps",
+      "BE",
+      "01/08",
+      "15:00",
+      "Europe/Brussels",
+      ""
+    ],
+    [
+      "Holanda",
+      "Zandvoort",
+      "NL",
+      "15/08",
+      "15:00",
+      "Europe/Amsterdam",
+      ""
+    ],
+    [
+      "Itália",
+      "Monza",
+      "IT",
+      "29/08",
+      "15:00",
+      "Europe/Rome",
+      ""
+    ],
+    [
+      "Japão",
+      "Fuji Speedway",
+      "JP",
+      "12/09",
+      "14:00",
+      "Asia/Tokyo",
+      ""
+    ],
+    [
+      "Eifel",
+      "Nürburgring GP",
+      "DE",
+      "26/09",
+      "15:00",
+      "Europe/Berlin",
+      ""
+    ],
+    [
+      "Espanha",
+      "Barcelona",
+      "ES",
+      "03/10",
+      "15:00",
+      "Europe/Madrid",
+      ""
+    ],
+    [
+      "Estados Unidos",
+      "Daytona",
+      "US",
+      "17/10",
+      "18:00",
+      "America/New_York",
+      ""
+    ],
+    [
+      "México",
+      "Hermanos Rodríguez",
+      "MX",
+      "31/10",
+      "14:00",
+      "America/Mexico_City",
+      ""
+    ],
+    [
+      "Catar",
+      "Lusail",
+      "QA",
+      "14/11",
+      "19:00",
+      "Asia/Qatar",
+      ""
+    ],
+    [
+      "Malásia",
+      "Sepang International Circuit",
+      "MY",
+      "21/11",
+      "15:00",
+      "Asia/Kuala_Lumpur",
+      ""
+    ],
+    [
+      "Abu Dhabi",
+      "Yas Marina",
+      "AE",
+      "28/11",
+      "17:00",
+      "Asia/Dubai",
+      ""
+    ]
+  ]
+}

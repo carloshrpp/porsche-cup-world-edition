@@ -1,0 +1,442 @@
+{
+  "season": 2027,
+  "revision": 1,
+  "articles": [
+    {
+      "id": "testes",
+      "date": "2027-02-04",
+      "title": "Bahrein a portas fechadas: o que esperar dos primeiros testes da PCWE?",
+      "subtitle": "Sem acesso à pista ou tempos públicos, o paddock chega à pré-temporada cercado de perguntas.",
+      "category": "Análises",
+      "asset": "launch_bahrain",
+      "authors": [
+        "Graham Goodwin",
+        "Stephen Kilbey"
+      ],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [
+        0
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Entre 5 e 7 de fevereiro, o Bahrain International Circuit receberá os testes privados da Porsche Cup World Edition. A atividade será realizada a portas fechadas, sem acesso de jornalistas e sem divulgação pública de tempos de volta."
+        },
+        {
+          "type": "p",
+          "text": "A preparação poderá envolver trabalho de adaptação, procedimentos de equipe e avaliação de consistência. Entretanto, sem acesso aos programas de cada garagem, qualquer leitura sobre prioridades ou desempenho permanece especulativa."
+        },
+        {
+          "type": "heading",
+          "text": "As perguntas antes da estreia"
+        },
+        {
+          "type": "p",
+          "text": "Como os pilotos vindos de diferentes categorias vão se adaptar ao 992 GT3 Cup? Qual será o impacto da experiência prévia em corridas de Porsche? E como as duplas irão organizar o trabalho ao longo de um calendário tão extenso?"
+        },
+        {
+          "type": "p",
+          "text": "Nenhuma dessas perguntas pode ser respondida com segurança antes da competição. A expectativa em torno de Manthey, Rutronik e das demais equipes não equivale a uma previsão de resultados."
+        },
+        {
+          "type": "p",
+          "text": "A abertura oficial está marcada para 21 de fevereiro, no Bahrein. Até lá, o público terá de aguardar: os testes não serão acompanhados pela imprensa e não haverá imagens de carros em atividade produzidas por esta redação."
+        }
+      ]
+    },
+    {
+      "id": "trofeus",
+      "date": "2027-01-30",
+      "title": "PCWE revela os troféus de seus primeiros campeões mundiais",
+      "subtitle": "Duas esculturas representam a excelência individual e a engenharia coletiva da competição.",
+      "category": "FIA",
+      "asset": "launch_trophies",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A organização apresentou os dois troféus perpétuos da Porsche Cup World Edition. As peças foram concebidas para acompanhar a história do campeonato e receber, a cada temporada, os nomes dos vencedores."
+        },
+        {
+          "type": "heading",
+          "text": "O Mundial de Pilotos"
+        },
+        {
+          "type": "p",
+          "text": "Com 75 centímetros de altura, o troféu de pilotos combina prata polida, detalhes dourados e uma esfera envolvida por elementos ascendentes inspirados na fluidez das linhas do Porsche 911. A base em mármore preto reserva espaço para os futuros campeões."
+        },
+        {
+          "type": "image",
+          "asset": "launch_drivers",
+          "caption": "Troféu mundial de pilotos · Ilustração PCWE."
+        },
+        {
+          "type": "heading",
+          "text": "O Mundial de Construtores"
+        },
+        {
+          "type": "p",
+          "text": "O troféu de construtores tem 90 centímetros e uma estrutura mais robusta. Seis elementos metálicos remetem à arquitetura do motor boxer, com titânio, fibra de carbono e detalhes dourados compondo a identidade da peça."
+        },
+        {
+          "type": "image",
+          "asset": "launch_constructors",
+          "caption": "Troféu mundial de construtores · Ilustração PCWE."
+        },
+        {
+          "type": "p",
+          "text": "As bases permanecem sem nomes de vencedores. A primeira gravação será definida somente ao final da temporada inaugural."
+        }
+      ]
+    },
+    {
+      "id": "porsche",
+      "date": "2027-01-27",
+      "title": "PCWE revela o Porsche que representa sua temporada inaugural",
+      "subtitle": "A pintura institucional do 992 GT3 Cup apresenta a identidade visual do campeonato.",
+      "category": "Técnica",
+      "asset": "launch_car",
+      "authors": [
+        "John Dagys"
+      ],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O Porsche 992 GT3 Cup com pintura institucional da PCWE foi apresentado em um evento de lançamento. O carro reúne a identidade gráfica da competição e funciona como peça de apresentação do projeto mundial."
+        },
+        {
+          "type": "p",
+          "text": "A escolha do 992 GT3 Cup estabelece a ligação entre a tradição das categorias monomarca e a proposta de uma temporada internacional. A carroceria do 911 e sua arquitetura de competição são a base comum dos projetos inscritos."
+        },
+        {
+          "type": "image",
+          "asset": "launch_launch",
+          "caption": "O carro institucional no cenário de apresentação do campeonato · Ilustração PCWE."
+        },
+        {
+          "type": "heading",
+          "text": "Uma identidade própria"
+        },
+        {
+          "type": "p",
+          "text": "A pintura de lançamento não corresponde à inscrição de uma equipe específica. Cada organização competirá com sua própria identidade visual, enquanto o carro institucional representa o campeonato como um todo."
+        },
+        {
+          "type": "p",
+          "text": "O próximo contato das equipes com a pista acontecerá durante os testes privados de fevereiro. Até lá, a apresentação permanece como uma vitrine do projeto, sem qualquer conclusão de desempenho."
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "date": "2027-01-24",
+      "title": "Conheça os 20 pilotos do grid inaugural da PCWE",
+      "subtitle": "De campeões mundiais a estreantes, as dez equipes estão definidas para a temporada 2027.",
+      "category": "Equipes",
+      "asset": "launch_grid",
+      "authors": [
+        "Filip Cleeren"
+      ],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O grid inaugural da Porsche Cup World Edition está completo. Dez equipes inscreveram dois pilotos cada, reunindo experiência internacional, especialistas em corridas de Porsche e talentos em ascensão."
+        },
+        {
+          "type": "p",
+          "text": "A seguir, conheça as duplas que disputarão a temporada. Cada cartão leva ao perfil oficial do piloto, com sua trajetória e informações esportivas."
+        },
+        {
+          "type": "grid"
+        },
+        {
+          "type": "p",
+          "text": "As primeiras comparações públicas de desempenho serão possíveis apenas na abertura do campeonato. Os testes privados de fevereiro não terão cobertura de pista."
+        }
+      ]
+    },
+    {
+      "id": "prestes",
+      "date": "2027-01-21",
+      "title": "Do simulador ao mundial: Carlos Prestes é confirmado pela KÜS",
+      "subtitle": "Brasileiro de Curitiba fará sua estreia profissional ao lado de Jaap van Lagen.",
+      "category": "Entrevistas",
+      "asset": "launch_sign",
+      "authors": [
+        "Giovani Danjo",
+        "Gabriel Carvalho"
+      ],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Jaap van Lagen"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard"
+      ],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A KÜS Team75 Bernhard confirmou Carlos Prestes para a temporada inaugural da PCWE. O brasileiro, nascido em Curitiba, ocupará o Porsche número 9 e terá o holandês Jaap van Lagen como companheiro."
+        },
+        {
+          "type": "p",
+          "text": "Prestes desenvolveu sua paixão pelo automobilismo em 2019 e começou a dedicar-se aos simuladores em 2022. A mudança para os Estados Unidos em 2026 abriu caminho para testes privados com carros GT3 junto a equipes da IMSA, sem que assinasse um contrato profissional naquele período."
+        },
+        {
+          "type": "image",
+          "asset": "launch_car9",
+          "caption": "Prestes ao lado do Porsche número 9 na sede da equipe · Ilustração PCWE."
+        },
+        {
+          "type": "heading",
+          "text": "Uma aposta em potencial"
+        },
+        {
+          "type": "p",
+          "text": "O desempenho nessas avaliações despertou o interesse de Timo Bernhard. A apresentação na sede da equipe marca uma nova etapa para o jovem piloto, que terá a oportunidade de transformar sua experiência virtual em aprendizado de competição."
+        },
+        {
+          "type": "p",
+          "text": "A presença de Van Lagen oferece uma referência importante para a adaptação. O brasileiro inicia sua trajetória sem resultados profissionais anteriores na categoria e terá na pré-temporada uma oportunidade de conhecer o ambiente de trabalho."
+        }
+      ]
+    },
+    {
+      "id": "newey",
+      "date": "2027-01-18",
+      "title": "Adrian Newey assume o comando técnico da Manthey",
+      "subtitle": "A equipe alemã aposta em experiência de engenharia para sua estreia no campeonato mundial.",
+      "category": "Técnica",
+      "asset": "launch_newey",
+      "authors": [
+        "Gary Watkins"
+      ],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [
+        "Fernando Alonso",
+        "Larry ten Voorde"
+      ],
+      "teams": [
+        "Manthey Racing"
+      ],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Manthey Racing confirmou Adrian Newey como diretor técnico de seu programa na PCWE. A contratação reúne um dos nomes mais conhecidos da engenharia de competição e uma organização com tradição nas corridas de Porsche."
+        },
+        {
+          "type": "p",
+          "text": "O desafio será distinto daquele dos monopostos: o carro de base é comum ao campeonato, e a capacidade de compreender seu comportamento, organizar o trabalho técnico e extrair consistência terá especial importância."
+        },
+        {
+          "type": "heading",
+          "text": "Uma dupla de referências"
+        },
+        {
+          "type": "p",
+          "text": "Fernando Alonso e Larry ten Voorde oferecem perfis complementares para o trabalho de desenvolvimento. A comunicação entre pilotos e engenheiros será uma das áreas a acompanhar durante a preparação."
+        },
+        {
+          "type": "p",
+          "text": "A expectativa em torno do projeto é elevada, mas nenhum desempenho de pista foi divulgado. A Manthey chegará ao Bahrein com o mesmo compromisso de preparação que as demais equipes."
+        }
+      ]
+    },
+    {
+      "id": "alonso-vettel",
+      "date": "2027-01-15",
+      "title": "Alonso e Vettel: dois campeões, um novo desafio",
+      "subtitle": "A chegada dos dois nomes consagrados coloca experiência e adaptação no centro das expectativas para a estreia da PCWE.",
+      "category": "Equipes",
+      "asset": "launch_alonso",
+      "authors": [
+        "Scott Mitchell-Malm",
+        "Filip Cleeren"
+      ],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [
+        "Fernando Alonso",
+        "Sebastian Vettel",
+        "Larry ten Voorde",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Rutronik Racing"
+      ],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fernando Alonso e Sebastian Vettel estarão em lados diferentes do grid inaugural da Porsche Cup World Edition. O espanhol defenderá a Manthey Racing com o número 14, enquanto o alemão competirá pela Rutronik Racing com o número 5."
+        },
+        {
+          "type": "p",
+          "text": "O encontro dos dois durante a apresentação institucional oferece uma imagem simbólica de uma temporada que reúne diferentes gerações. Ambos trazem experiência de títulos mundiais na Fórmula 1, mas a nova categoria exigirá uma adaptação própria."
+        },
+        {
+          "type": "heading",
+          "text": "Um desafio diferente"
+        },
+        {
+          "type": "p",
+          "text": "Alonso terá Larry ten Voorde como companheiro, enquanto Vettel dividirá a garagem com Robert de Haan. A experiência dos especialistas em Porsche torna a comparação interna particularmente interessante."
+        },
+        {
+          "type": "p",
+          "text": "A presença dos campeões amplia a atenção sobre a categoria, mas não permite antecipar a ordem competitiva. Os primeiros indícios de desempenho permanecerão reservados às equipes durante os testes fechados no Bahrein."
+        }
+      ]
+    },
+    {
+      "id": "calendario",
+      "date": "2027-01-11",
+      "title": "De Sakhir a Abu Dhabi: conheça o calendário mundial de 2027",
+      "subtitle": "Vinte e quatro etapas levam a PCWE a circuitos de rua, autódromos históricos e pistas de endurance.",
+      "category": "Calendário",
+      "asset": "launch_calendarstage",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A organização revelou o calendário inaugural da PCWE. A temporada começa no Bahrein em fevereiro e termina em Yas Marina em novembro, com uma sequência de desafios em cinco continentes."
+        },
+        {
+          "type": "p",
+          "text": "Bathurst e Sebring aparecem logo nas primeiras semanas, antes de uma passagem por Imola, Portimão e Baku. O meio do ano reúne Le Mans, Silverstone, Interlagos e Spa-Francorchamps, enquanto a reta final inclui Daytona, México, Lusail e Sepang."
+        },
+        {
+          "type": "image",
+          "asset": "launch_calendar",
+          "caption": "Material gráfico de divulgação do calendário · Ilustração PCWE."
+        },
+        {
+          "type": "heading",
+          "text": "As 24 etapas"
+        },
+        {
+          "type": "calendar"
+        },
+        {
+          "type": "p",
+          "text": "A programação prevê testes privados no Bahrein entre 5 e 7 de fevereiro. As datas abaixo correspondem às corridas do calendário oficial, com horários locais disponíveis na página de cada GP."
+        }
+      ]
+    },
+    {
+      "id": "fundacao",
+      "date": "2027-01-08",
+      "title": "Uma nova era para as corridas de Porsche: nasce a PCWE",
+      "subtitle": "O campeonato mundial estreia em 2027 com uma proposta de competição internacional entre vinte pilotos e dez equipes.",
+      "category": "FIA",
+      "asset": "launch_launch",
+      "authors": [],
+      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "special",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Porsche Cup World Edition apresentou seu projeto de campeonato mundial para 2027. A categoria reúne equipes de diferentes tradições do automobilismo e coloca o Porsche 992 GT3 Cup no centro de uma temporada de alcance internacional."
+        },
+        {
+          "type": "p",
+          "text": "A apresentação institucional antecipou a identidade visual da competição, concebida para acompanhar o público desde a primeira corrida até a decisão do título. O projeto prevê dois campeonatos, um de pilotos e outro de equipes."
+        },
+        {
+          "type": "image",
+          "asset": "launch_car",
+          "caption": "O Porsche de apresentação traduz a identidade visual da categoria · Ilustração PCWE."
+        },
+        {
+          "type": "heading",
+          "text": "Uma temporada para construir história"
+        },
+        {
+          "type": "p",
+          "text": "O calendário terá 24 etapas. Antes da abertura, o Bahrein receberá três dias de testes privados, entre 5 e 7 de fevereiro. A primeira corrida está marcada para 21 de fevereiro, no mesmo autódromo."
+        },
+        {
+          "type": "p",
+          "text": "O lançamento inaugura uma história ainda sem vencedores. A partir da primeira bandeirada, cada resultado passará a compor o registro esportivo do campeonato."
+        }
+      ]
+    }
+  ]
+}
