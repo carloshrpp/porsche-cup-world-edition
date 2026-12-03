@@ -1,17 +1,15 @@
 {
   "season": 2027,
-  "revision": 4,
+  "revision": 5,
   "articles": [
     {
       "id": "PCWE-BH-2027-01",
       "date": "2027-02-21",
-      "title": "Ten Voorde inaugura a história da PCWE com vitória no Bahrein",
-      "subtitle": "Manthey conquista dobradinha na primeira corrida do campeonato.",
-      "category": "Equipes",
-      "asset": "assets/bh2027-gerar-podium.webp",
-      "image": "assets/bh2027-gerar-podium.webp",
+      "title": "Ten Voorde vence no Bahrein e abre temporada com dobradinha da Manthey",
+      "subtitle": "Holandês transforma pole em vitória; Alonso e De Haan completam o primeiro pódio do mundial.",
+      "category": "Paddock",
+      "author": "Rafael Monteiro",
       "authors": [],
-      "author": "Redação PCWE",
       "media": "PCWE Media",
       "format": "standard",
       "preview": false,
@@ -29,185 +27,79 @@
         1
       ],
       "tags": [
-        "Bahrein",
         "Temporada 2027"
       ],
+      "image": "assets/bh2027-gerar-podium.webp",
+      "asset": "assets/bh2027-gerar-podium.webp",
       "blocks": [
         {
           "type": "p",
-          "text": "Larry ten Voorde venceu a primeira corrida da Porsche Cup World Edition, completando as 20 voltas em 41:20.640. Fernando Alonso terminou a 2,168 segundos e Robert de Haan completou o pódio, a 7,031 segundos do vencedor."
+          "text": "Larry ten Voorde é o primeiro vencedor da Porsche Cup World Edition. O holandês completou as 20 voltas do GP do Bahrein em 41:20.640, com Fernando Alonso a 2,168 segundos. Robert de Haan levou a Rutronik ao terceiro lugar, a 7,031 segundos do vencedor. A prova noturna em Sakhir terminou com os 20 carros classificados e inaugurou uma disputa que terá outras 23 etapas."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-grid-alinhado-drone.webp",
+          "asset": "assets/bh2027-corrida-grid-alinhado-drone.webp",
+          "caption": "Corrida · Grid de largada em vista aérea"
         },
         {
           "type": "p",
-          "text": "A Manthey sai do Bahrein com 45 pontos, contra 27 da Rutronik e 18 da Absolute. Ten Voorde lidera o mundial com 26 pontos, sete à frente de Alonso."
+          "text": "A largada reuniu os dois carros da Manthey na primeira fila e De Haan na terceira posição. A ordem dos três primeiros do grid foi também a da bandeirada, mas os intervalos finais mostram que Alonso permaneceu próximo do vencedor. O espanhol ainda saiu com o bônus da melhor volta, em 2:03.314."
         },
         {
           "type": "image",
-          "asset": "assets/bh2027-gerar-celebracao-mantley.webp",
-          "image": "assets/bh2027-gerar-celebracao-mantley.webp",
-          "url": "assets/bh2027-gerar-celebracao-mantley.webp",
-          "caption": "Cerimônias · Celebração da Manthey (Ilustração gerada por IA)"
+          "image": "assets/bh2027-corrida-largada-na-reta.webp",
+          "asset": "assets/bh2027-corrida-largada-na-reta.webp",
+          "caption": "Corrida · Largada na reta principal"
         },
         {
           "type": "image",
-          "asset": "assets/bh2027-corrida-bandeirada.webp",
+          "image": "assets/bh2027-corrida-caos-curva-1.webp",
+          "asset": "assets/bh2027-corrida-caos-curva-1.webp",
+          "caption": "Corrida · Pelotão na curva 1"
+        },
+        {
+          "type": "heading",
+          "text": "A corrida além do pódio"
+        },
+        {
+          "type": "p",
+          "text": "Vettel terminou em quarto, seguido pelos dois carros da Absolute. Oeverhaus e Schuring ocuparam sétimo e oitavo, fechando um bloco de oito posições dominado por quatro equipes. Feller e Müller conquistaram os últimos pontos. Prestes recuperou-se após dois contratempos e foi 13º; Maxson caiu de 14º para 19º após punição de cinco segundos."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-os-4-primeiros.webp",
+          "asset": "assets/bh2027-corrida-os-4-primeiros.webp",
+          "caption": "Corrida · Pelotão da frente"
+        },
+        {
+          "type": "image",
           "image": "assets/bh2027-corrida-bandeirada.webp",
-          "url": "assets/bh2027-corrida-bandeirada.webp",
-          "caption": "Corrida · Bandeirada da corrida (Replay tratado por IA)"
+          "asset": "assets/bh2027-corrida-bandeirada.webp",
+          "caption": "Corrida · Bandeirada da corrida"
         },
         {
           "type": "p",
-          "text": "Os 20 pilotos completaram a prova. A próxima etapa está marcada para 7 de março, em Bathurst."
-        },
-        {
-          "type": "p",
-          "text": "Cobertura do campeonato simulado PCWE. Imagens de replay tratadas por IA e reconstruções ilustrativas identificadas na galeria."
-        }
-      ]
-    },
-    {
-      "id": "PCWE-BH-2027-02",
-      "date": "2027-02-20",
-      "title": "A primeira pole da história tem dono",
-      "subtitle": "Ten Voorde lidera classificação e garante a primeira fila da Manthey.",
-      "category": "Análises",
-      "asset": "assets/bh2027-gerar-ten-voorde-pole.webp",
-      "image": "assets/bh2027-gerar-ten-voorde-pole.webp",
-      "authors": [],
-      "author": "Redação PCWE",
-      "media": "PCWE Media",
-      "format": "standard",
-      "preview": false,
-      "drivers": [
-        "Larry ten Voorde",
-        "Fernando Alonso",
-        "Robert de Haan",
-        "Carlos Prestes"
-      ],
-      "teams": [
-        "Manthey Racing",
-        "Rutronik Racing",
-        "KÜS Team75 Bernhard"
-      ],
-      "gps": [
-        1
-      ],
-      "tags": [
-        "Bahrein",
-        "Temporada 2027"
-      ],
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Com 2:03.014, Larry ten Voorde conquistou a pole position da abertura da temporada. Alonso ficou a 0,271 segundo, enquanto De Haan registrou 2:03.359."
-        },
-        {
-          "type": "p",
-          "text": "Quaresmini e Ghiretti completaram os cinco primeiros. Carlos Prestes classificou-se em oitavo com 2:04.523, na estreia pela KÜS."
-        },
-        {
-          "type": "image",
-          "asset": "assets/bh2027-classificacao-alonso.webp",
-          "image": "assets/bh2027-classificacao-alonso.webp",
-          "url": "assets/bh2027-classificacao-alonso.webp",
-          "caption": "Classificação · Alonso em classificação (Replay tratado por IA)"
-        },
-        {
-          "type": "image",
-          "asset": "assets/bh2027-classificacao-ten-voorde.webp",
-          "image": "assets/bh2027-classificacao-ten-voorde.webp",
-          "url": "assets/bh2027-classificacao-ten-voorde.webp",
-          "caption": "Classificação · Ten Voorde em classificação (Replay tratado por IA)"
-        },
-        {
-          "type": "p",
-          "text": "A pole rendeu um ponto adicional ao holandês, conforme a pontuação homologada."
-        },
-        {
-          "type": "p",
-          "text": "Cobertura do campeonato simulado PCWE. Imagens de replay tratadas por IA e reconstruções ilustrativas identificadas na galeria."
+          "text": "A Manthey lidera os construtores com 45 pontos. Ten Voorde soma 26, Alonso 19 e De Haan 15. A próxima etapa acontece em 7 de março, em Bathurst. O resultado inaugural estabelece uma referência, mas não garante que a mesma hierarquia se repita em um circuito de características tão diferentes."
         }
       ]
     },
     {
       "id": "PCWE-BH-2027-03",
       "date": "2027-02-21",
-      "title": "Estreia de resistência para o Porsche #9",
-      "subtitle": "Prestes recupera posições e termina em 13º após uma corrida movimentada.",
-      "category": "Análises",
-      "asset": "assets/bh2027-classificacao-prestes.webp",
-      "image": "assets/bh2027-classificacao-prestes.webp",
+      "title": "Do último lugar ao 13º: Prestes recupera sete posições em estreia conturbada",
+      "subtitle": "Dois contratempos interrompem a corrida do brasileiro, que completa a distância sem pontuar.",
+      "category": "Paddock",
+      "author": "Rafael Monteiro",
       "authors": [],
-      "author": "Redação PCWE",
-      "media": "PCWE Media",
-      "format": "standard",
-      "preview": false,
-      "drivers": [
-        "Carlos Prestes",
-        "Jaap van Lagen",
-        "Theo Oeverhaus",
-        "Tyler Maxson"
-      ],
-      "teams": [
-        "KÜS Team75 Bernhard"
-      ],
-      "gps": [
-        1
-      ],
-      "tags": [
-        "Bahrein",
-        "Temporada 2027"
-      ],
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Carlos Prestes largou em oitavo e terminou a primeira corrida em 13º. O brasileiro enfrentou um contato com Theo Oeverhaus e um segundo contratempo envolvendo um balizador, mas completou as 20 voltas."
-        },
-        {
-          "type": "p",
-          "text": "Na última volta, a disputa com Tyler Maxson terminou em contato. Os comissários não puniram Prestes e aplicaram cinco segundos ao adversário."
-        },
-        {
-          "type": "image",
-          "asset": "assets/bh2027-corrida-carros-da-kus.webp",
-          "image": "assets/bh2027-corrida-carros-da-kus.webp",
-          "url": "assets/bh2027-corrida-carros-da-kus.webp",
-          "caption": "Corrida · Porsches da KÜS Team75 (Replay tratado por IA)"
-        },
-        {
-          "type": "image",
-          "asset": "assets/bh2027-corrida-prestes-x-maxson.webp",
-          "image": "assets/bh2027-corrida-prestes-x-maxson.webp",
-          "url": "assets/bh2027-corrida-prestes-x-maxson.webp",
-          "caption": "Corrida · Disputa entre Prestes e Maxson (Replay tratado por IA)"
-        },
-        {
-          "type": "p",
-          "text": "Jaap van Lagen terminou em 20º. A KÜS encerra a primeira etapa sem pontos, com Bathurst como próximo desafio."
-        },
-        {
-          "type": "p",
-          "text": "Cobertura do campeonato simulado PCWE. Imagens de replay tratadas por IA e reconstruções ilustrativas identificadas na galeria."
-        }
-      ]
-    },
-    {
-      "id": "PCWE-BH-2027-04",
-      "date": "2027-02-21",
-      "title": "Comissários encerram investigações do Bahrein",
-      "subtitle": "Duas decisões integram a classificação definitiva da abertura.",
-      "category": "FIA",
-      "asset": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
-      "image": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
-      "authors": [],
-      "author": "Redação PCWE",
       "media": "PCWE Media",
       "format": "standard",
       "preview": false,
       "drivers": [
         "Carlos Prestes",
         "Theo Oeverhaus",
-        "Tyler Maxson"
+        "Tyler Maxson",
+        "Jaap van Lagen"
       ],
       "teams": [
         "KÜS Team75 Bernhard",
@@ -218,49 +110,515 @@
         1
       ],
       "tags": [
-        "Bahrein",
         "Temporada 2027"
       ],
+      "image": "assets/bh2027-corrida-incidente-prestes.webp",
+      "asset": "assets/bh2027-corrida-incidente-prestes.webp",
       "blocks": [
         {
           "type": "p",
-          "text": "A Direção de Prova homologou a classificação e a corrida do GP do Bahrein no documento RD-HOM-2027-001."
+          "text": "Carlos Prestes não teve a estreia que a oitava posição no grid sugeria. O brasileiro terminou em 13º depois de cair ao fim do pelotão. Entre a largada e a bandeirada, o #9 enfrentou um contato com Theo Oeverhaus, uma nova rodada envolvendo um balizador e uma disputa até a última volta com Tyler Maxson."
+        },
+        {
+          "type": "heading",
+          "text": "A corrida muda de rumo"
         },
         {
           "type": "p",
-          "text": "O contato entre Prestes e Oeverhaus foi classificado como incidente de corrida, sem penalidade para ambos. No segundo incidente, Tyler Maxson recebeu cinco segundos por causar uma colisão evitável na última volta."
+          "text": "O primeiro contato ocorreu na saída de curva, quando os dois carros convergiram para uma região de espaço reduzido. Prestes saiu da pista. A investigação posterior concluiu que ambos contribuíram para a aproximação, sem responsabilidade predominante comprovada. Não houve punição."
         },
         {
           "type": "image",
-          "asset": "assets/bh2027-corrida-prestes-x-maxson.webp",
+          "image": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
+          "asset": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
+          "caption": "Corrida · Disputa entre Prestes e Oeverhaus"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-prestes-tocando-na-barreira.webp",
+          "asset": "assets/bh2027-corrida-prestes-tocando-na-barreira.webp",
+          "caption": "Corrida · Porsche #9 junto à barreira"
+        },
+        {
+          "type": "p",
+          "text": "Um segundo contratempo, envolvendo um balizador na pista, provocou nova rodada. Os incidentes custaram posições e deixaram o brasileiro diante de uma corrida de recuperação. Em vez de abandonar, completou as 20 voltas e recuperou sete lugares a partir da última posição."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-prestes-pino-t1.webp",
+          "asset": "assets/bh2027-corrida-prestes-pino-t1.webp",
+          "caption": "Corrida · Porsche #9 e o balizador"
+        },
+        {
+          "type": "heading",
+          "text": "A última volta"
+        },
+        {
+          "type": "p",
+          "text": "A disputa com Maxson terminou em contato lateral. Os comissários entenderam que o americano convergiu para o #9 sem manter trajetória segura e aplicaram cinco segundos ao piloto da Lionspeed. Prestes manteve o 13º lugar, a 1:01.994 do vencedor."
+        },
+        {
+          "type": "image",
           "image": "assets/bh2027-corrida-prestes-x-maxson.webp",
-          "url": "assets/bh2027-corrida-prestes-x-maxson.webp",
-          "caption": "Corrida · Disputa entre Prestes e Maxson (Replay tratado por IA)"
+          "asset": "assets/bh2027-corrida-prestes-x-maxson.webp",
+          "caption": "Corrida · Disputa entre Prestes e Maxson"
         },
         {
           "type": "p",
-          "text": "A penalidade deslocou Maxson do 14º para o 19º lugar. As demais investigações foram encerradas."
+          "text": "O resultado não rende pontos, e tampouco permite classificar a estreia como uma corrida limpa. Há, porém, um elemento positivo: a recuperação depois de perder contato com o grupo. O desafio da KÜS é converter velocidade de classificação em uma corrida sem perdas tão grandes."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-04",
+      "date": "2027-02-21",
+      "title": "Comissários encerram investigação do contato entre Prestes e Oeverhaus",
+      "subtitle": "Incidente 001: nenhum dos pilotos recebe penalidade.",
+      "category": "FIA",
+      "author": "Comissários Desportivos",
+      "authors": [],
+      "media": "Direção de Prova PCWE",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Theo Oeverhaus"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard",
+        "Proton Competition"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
+      "asset": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "GP do Bahrein — Incidente 001. Infração investigada: causar uma colisão. Decisão definitiva: No Further Action (NFA)."
+        },
+        {
+          "type": "heading",
+          "text": "Fundamentação"
         },
         {
           "type": "p",
-          "text": "Cobertura do campeonato simulado PCWE. Imagens de replay tratadas por IA e reconstruções ilustrativas identificadas na galeria."
+          "text": "Após análise das imagens complementares e do depoimento, os comissários constataram que Oeverhaus estava à frente, utilizando a zebra externa, enquanto o #9 apresentava sobreposição parcial com a traseira do adversário. As imagens indicaram convergência de Oeverhaus para o interior e redução do espaço disponível."
+        },
+        {
+          "type": "p",
+          "text": "O #9 também contribuiu para a aproximação ao espalhar na saída da curva. As evidências não permitem atribuir responsabilidade predominante a nenhum dos pilotos com segurança."
+        },
+        {
+          "type": "heading",
+          "text": "Decisão"
+        },
+        {
+          "type": "p",
+          "text": "Carlos Prestes: sem penalidade. Theo Oeverhaus: sem penalidade. Incidente de corrida com contribuição de ambos os pilotos. Investigação oficialmente encerrada."
         }
       ]
     },
     {
       "id": "PCWE-BH-2027-05",
       "date": "2027-02-21",
-      "title": "Alonso conquista a primeira volta rápida da temporada",
-      "subtitle": "O espanhol soma um ponto extra após marcar 2:03.314.",
-      "category": "Análises",
-      "asset": "assets/bh2027-corrida-carro-fernando-alonso.webp",
-      "image": "assets/bh2027-corrida-carro-fernando-alonso.webp",
+      "title": "Alonso conquista a primeira volta rápida por três milésimos",
+      "subtitle": "De Haan fica a 0,003 segundo da marca do espanhol.",
+      "category": "Técnica",
+      "author": "Markus Weber",
       "authors": [],
-      "author": "Redação PCWE",
       "media": "PCWE Media",
       "format": "standard",
       "preview": false,
       "drivers": [
+        "Fernando Alonso",
+        "Robert de Haan",
+        "Larry ten Voorde"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Rutronik Racing"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-carro-fernando-alonso.webp",
+      "asset": "assets/bh2027-corrida-carro-fernando-alonso.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fernando Alonso saiu de Sakhir com o segundo lugar e um ponto adicional pela melhor volta da corrida. O 2:03.314 foi registrado na quinta passagem. Robert de Haan chegou a 2:03.317 na volta 15, apenas três milésimos acima da marca."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-ten-voorde-2.webp",
+          "asset": "assets/bh2027-corrida-ten-voorde-2.webp",
+          "caption": "Corrida · Porsche #25 durante a corrida"
+        },
+        {
+          "type": "p",
+          "text": "Ten Voorde registrou 2:03.371 na volta 17, a 57 milésimos de Alonso. A proximidade entre as três melhores voltas contrasta com os intervalos finais da corrida. Uma volta isolada mede o potencial de um carro em determinadas condições; não demonstra, por si só, superioridade ao longo de toda a distância."
+        },
+        {
+          "type": "p",
+          "text": "Alonso soma 19 pontos e fica sete atrás de Ten Voorde, que também pontuou pela pole. De Haan, apesar de ficar muito próximo da melhor volta, termina a etapa com os 15 pontos correspondentes ao terceiro lugar."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-06",
+      "date": "2027-02-21",
+      "title": "KÜS deixa Sakhir sem pontos após classificação promissora",
+      "subtitle": "Oitavo no grid, Prestes termina em 13º; Van Lagen fecha a classificação da corrida.",
+      "category": "Equipes",
+      "author": "Rafael Monteiro",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Jaap van Lagen"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-carros-da-kus.webp",
+      "asset": "assets/bh2027-corrida-carros-da-kus.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A primeira etapa da KÜS Team75 Bernhard termina sem pontos. Carlos Prestes mostrou velocidade suficiente para largar em oitavo, mas os incidentes de domingo interromperam sua corrida. Jaap van Lagen largou em 15º e chegou em 20º."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-van-lagen-fundo-do-grid.webp",
+          "asset": "assets/bh2027-corrida-van-lagen-fundo-do-grid.webp",
+          "caption": "Corrida · Porsche #17 de Van Lagen"
+        },
+        {
+          "type": "p",
+          "text": "Na classificação, o brasileiro foi 1,481 segundo mais rápido que o companheiro. Na corrida, a diferença final entre os dois foi de 13,952 segundos. Esses números devem ser analisados com cuidado: as ocorrências do #9 impedem uma comparação direta de ritmo puro baseada apenas no tempo total."
+        },
+        {
+          "type": "p",
+          "text": "A KÜS aparece em oitavo entre os construtores pelo critério de melhores colocações. A diferença para a zona de pontos não é apenas uma questão de posição de largada: Sven Müller, décimo, terminou 17,976 segundos à frente de Prestes. Evitar perdas durante a corrida será tão importante quanto encontrar velocidade adicional."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-07",
+      "date": "2027-02-21",
+      "title": "Maxson recebe cinco segundos por colisão na última volta",
+      "subtitle": "Incidente 002: piloto da Lionspeed cai de 14º para 19º; Prestes permanece sem punição.",
+      "category": "FIA",
+      "author": "Comissários Desportivos",
+      "authors": [],
+      "media": "Direção de Prova PCWE",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Tyler Maxson"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard",
+        "Lionspeed GP"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-prestes-x-maxson.webp",
+      "asset": "assets/bh2027-corrida-prestes-x-maxson.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "GP do Bahrein — Incidente 002. Envolvidos: Carlos Prestes (#9) e Tyler Maxson (#77). Momento: última volta. Infração: causing a collision."
+        },
+        {
+          "type": "heading",
+          "text": "Análise das evidências"
+        },
+        {
+          "type": "p",
+          "text": "Após análise de sete imagens, incluindo as perspectivas dos dois pilotos, os comissários constataram que Prestes chegou à curva à frente, Maxson utilizou extensivamente a zebra interna e o #9 deixou espaço suficiente. Na saída, Maxson convergiu em direção ao adversário, provocando contato lateral."
+        },
+        {
+          "type": "p",
+          "text": "As imagens indicaram responsabilidade predominante de Maxson, embora não permitissem confirmar os comandos de aceleração e direção. A ausência de perda de posição de Prestes não elimina a responsabilidade pelo contato."
+        },
+        {
+          "type": "heading",
+          "text": "Veredito definitivo"
+        },
+        {
+          "type": "p",
+          "text": "Carlos Prestes: sem penalidade. Tyler Maxson: cinco segundos adicionados ao tempo final de corrida. Maxson não manteve trajetória segura durante a tentativa de ultrapassagem, causando uma colisão evitável. A classificação homologada registra sua queda de P14 para P19. Investigação encerrada."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-08",
+      "date": "2027-02-21",
+      "title": "Direção de Prova homologa os resultados da etapa inaugural",
+      "subtitle": "Documento RD-HOM-2027-001 confirma classificação, grid, corrida e pontuação dos mundiais.",
+      "category": "FIA",
+      "author": "Direção de Prova",
+      "authors": [],
+      "media": "Direção de Prova PCWE",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Larry ten Voorde",
+        "Fernando Alonso",
+        "Robert de Haan",
+        "Tyler Maxson"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Rutronik Racing",
+        "Lionspeed GP"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-gerar-trofeu-pcwe-grande-premio-do-bahrein.webp",
+      "asset": "assets/bh2027-gerar-trofeu-pcwe-grande-premio-do-bahrein.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Documento RD-HOM-2027-001 — GP do Bahrein, etapa 01/24. A classificação, o grid de largada e a corrida encontram-se homologados, conforme os artigos 12, 13 e 14 do Regulamento Esportivo PCWE-002."
+        },
+        {
+          "type": "p",
+          "text": "Larry ten Voorde: pole position, 2:03.014. Fernando Alonso: melhor volta, 2:03.314. Tyler Maxson: penalidade de cinco segundos aplicada. As demais investigações estão encerradas."
+        },
+        {
+          "type": "heading",
+          "text": "Pontuação e ratificação"
+        },
+        {
+          "type": "p",
+          "text": "Foram distribuídos 101 pontos pelas posições de chegada e dois pontos de bônus. A Administração Geral ratificou o artigo 11: a pontuação de construtores corresponde à soma dos pontos dos dois pilotos, incluindo os bônus. Ambos os campeonatos totalizam 103 pontos, sem divergência contábil."
+        },
+        {
+          "type": "p",
+          "text": "Os resultados da etapa são definitivos. O Mundial de Pilotos é liderado por Ten Voorde (26 pontos) e o de Construtores pela Manthey (45 pontos)."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-09",
+      "date": "2027-02-21",
+      "title": "Manthey sai de Sakhir com 45 pontos e a primeira dobradinha",
+      "subtitle": "A equipe converte a primeira fila em dois lugares no pódio e abre 18 pontos sobre a Rutronik.",
+      "category": "Equipes",
+      "author": "James Mitchell",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Larry ten Voorde",
+        "Fernando Alonso"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Rutronik Racing"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-gerar-celebracao-mantley.webp",
+      "asset": "assets/bh2027-gerar-celebracao-mantley.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Manthey conquistou o máximo de pontos disponível para uma equipe no Bahrein: 25 pela vitória, 18 pelo segundo lugar e os dois bônus. O resultado deixa a organização 18 pontos à frente da Rutronik e 27 à frente da Absolute."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-mantley-race.webp",
+          "asset": "assets/bh2027-corrida-mantley-race.webp",
+          "caption": "Corrida · Manthey Racing"
+        },
+        {
+          "type": "p",
+          "text": "A dobradinha tem importância esportiva e histórica, mas o resultado não elimina a disputa interna. Ten Voorde ganhou sete pontos sobre Alonso, e a diferença na chegada foi de apenas 2,168 segundos. Com ambos os pilotos entre os principais candidatos ao campeonato, a gestão das disputas internas será um tema natural da temporada."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-gerar-ten-voorde-com-trofeu.webp",
+          "asset": "assets/bh2027-gerar-ten-voorde-com-trofeu.webp",
+          "caption": "Cerimônias · Ten Voorde com o troféu"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-gerar-champagne-no-podium.webp",
+          "asset": "assets/bh2027-gerar-champagne-no-podium.webp",
+          "caption": "Cerimônias · Celebração no pódio"
+        },
+        {
+          "type": "p",
+          "text": "A equipe chega à próxima etapa como referência inicial. O tamanho da vantagem em Sakhir, contudo, precisa ser interpretado no contexto de uma única corrida, sem conclusões definitivas sobre o restante do calendário."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-10",
+      "date": "2027-02-21",
+      "title": "Rutronik coloca dois carros no top 4, Absolute pressiona e Proton pontua em dobro",
+      "subtitle": "Quatro equipes ocupam as oito primeiras posições na abertura do mundial.",
+      "category": "Análises",
+      "author": "Markus Weber",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Robert de Haan",
+        "Sebastian Vettel",
+        "Alessandro Ghiretti",
+        "Gianmarco Quaresmini",
+        "Theo Oeverhaus",
+        "Flynt Schuring"
+      ],
+      "teams": [
+        "Rutronik Racing",
+        "Absolute Racing",
+        "Proton Competition"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-os-4-primeiros.webp",
+      "asset": "assets/bh2027-corrida-os-4-primeiros.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Robert de Haan e Sebastian Vettel somaram 27 pontos para a Rutronik no Bahrein. De Haan conquistou o pódio, enquanto Vettel avançou de sexto no grid para quarto. A equipe termina como a principal perseguidora da Manthey."
+        },
+        {
+          "type": "p",
+          "text": "A disputa imediatamente atrás de Vettel foi apertada: Ghiretti chegou apenas 0,561 segundo depois do alemão, e Quaresmini a 0,768 de Ghiretti. A Absolute registrou 18 pontos, com seus dois carros entre os seis melhores."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-briga-pelotao-do-meio.webp",
+          "asset": "assets/bh2027-corrida-briga-pelotao-do-meio.webp",
+          "caption": "Corrida · Disputa no pelotão intermediário"
+        },
+        {
+          "type": "p",
+          "text": "A Proton também pontuou com ambos os pilotos. Oeverhaus saiu de 11º para sétimo; Schuring passou de sétimo no grid a oitavo na corrida. A separação de 0,607 segundo entre os companheiros na chegada mostra o quanto o grupo intermediário pode ser disputado."
+        },
+        {
+          "type": "p",
+          "text": "A concentração das quatro equipes no top 8 é o principal retrato competitivo da abertura. Ainda é cedo para saber se a hierarquia se manterá em circuitos diferentes."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-11",
+      "date": "2027-02-21",
+      "title": "Feller e Müller fecham a zona de pontos; seis equipes deixam o Bahrein com saldo positivo",
+      "subtitle": "A batalha pelo décimo lugar separa a Saintéloc das quatro equipes que não pontuaram.",
+      "category": "Análises",
+      "author": "Javier Martínez",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Ricardo Feller",
+        "Sven Müller",
+        "Marvin Klein",
+        "Simone Iaquinta",
+        "Callum Voisin",
+        "Dorian Boccolacci",
+        "Harri Jones",
+        "Tyler Maxson"
+      ],
+      "teams": [
+        "Emil Frey Racing",
+        "Saintéloc Racing",
+        "Dinamic GT",
+        "Herberth Motorsport",
+        "Lionspeed GP"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-saintlogic.webp",
+      "asset": "assets/bh2027-corrida-saintlogic.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ricardo Feller foi nono no Bahrein e marcou dois pontos para a Emil Frey. Sven Müller, décimo, garantiu o primeiro ponto da Saintéloc. Marvin Klein terminou a apenas 0,694 segundo do companheiro, mas fora da zona de pontuação."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-herberth.webp",
+          "asset": "assets/bh2027-corrida-herberth.webp",
+          "caption": "Corrida · Herberth Motorsport"
+        },
+        {
+          "type": "p",
+          "text": "Simone Iaquinta avançou de 14º para 12º e foi o melhor representante da Dinamic. Callum Voisin terminou em 14º, enquanto Stephen Jelley foi 17º. A Herberth, assim como Dinamic, KÜS e Lionspeed, deixa Sakhir sem pontos."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-lionspeed.webp",
+          "asset": "assets/bh2027-corrida-lionspeed.webp",
+          "caption": "Corrida · Lionspeed GP"
+        },
+        {
+          "type": "p",
+          "text": "Dorian Boccolacci ganhou cinco posições em relação à largada, chegando em 15º. O resultado mostra que avançar no pelotão não necessariamente significa pontuar. A disputa pelos últimos lugares do top 10 promete ser relevante para o campeonato de construtores, especialmente quando as equipes da frente ocupam boa parte das posições disponíveis."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-13",
+      "date": "2027-02-21",
+      "title": "Coletiva do pódio: vitória, volta rápida e o primeiro troféu da Rutronik",
+      "subtitle": "Ten Voorde, Alonso e De Haan respondem sobre a abertura do mundial.",
+      "category": "Entrevistas",
+      "author": "James Mitchell",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Larry ten Voorde",
         "Fernando Alonso",
         "Robert de Haan"
       ],
@@ -272,46 +630,212 @@
         1
       ],
       "tags": [
-        "Bahrein",
         "Temporada 2027"
       ],
+      "image": "assets/bh2027-gerar-coletiva-pos-gp.webp",
+      "asset": "assets/bh2027-gerar-coletiva-pos-gp.webp",
       "blocks": [
         {
           "type": "p",
-          "text": "Fernando Alonso registrou a melhor volta da corrida do Bahrein, em 2:03.314, na quinta passagem. Robert de Haan ficou apenas três milésimos atrás, com 2:03.317."
+          "text": "Os três primeiros colocados do GP do Bahrein participaram da coletiva de encerramento da etapa. A dobradinha da Manthey e o pódio de De Haan foram os principais temas da conversa."
+        },
+        {
+          "type": "heading",
+          "text": "Larry ten Voorde — vencedor"
+        },
+        {
+          "type": "quote",
+          "text": "Pergunta: Você conquistou a pole e a vitória, mas Alonso terminou a pouco mais de dois segundos. O que representa esse resultado?"
         },
         {
           "type": "p",
-          "text": "O segundo lugar e o bônus da volta rápida levam Alonso a 19 pontos no Mundial de Pilotos. A disputa pelo campeonato segue aberta após a etapa inaugural."
+          "text": "Larry ten Voorde: É o começo que qualquer piloto gostaria de ter. A pole foi importante, mas o resultado da corrida é o que conta mais. Ter Fernando tão próximo mostra que não podemos nos acomodar. É um ótimo dia para a equipe e ainda temos muito trabalho pela frente."
+        },
+        {
+          "type": "heading",
+          "text": "Fernando Alonso — segundo colocado"
+        },
+        {
+          "type": "quote",
+          "text": "Pergunta: A melhor volta ficou com você. O segundo lugar deixa uma sensação de oportunidade perdida?"
+        },
+        {
+          "type": "p",
+          "text": "Fernando Alonso: Quero sempre disputar a vitória, mas 19 pontos são um bom começo. Larry fez o resultado que precisava. Uma volta rápida não significa automaticamente que você tinha a corrida nas mãos. Temos de entender o que podemos melhorar e aproveitar a próxima oportunidade."
+        },
+        {
+          "type": "heading",
+          "text": "Robert de Haan — terceiro colocado"
+        },
+        {
+          "type": "quote",
+          "text": "Pergunta: Você ficou a três milésimos da melhor volta e terminou no pódio. A Rutronik pode desafiar a Manthey?"
+        },
+        {
+          "type": "p",
+          "text": "Robert de Haan: O pódio é uma boa referência. Temos velocidade, mas precisamos trabalhar para transformar isso em resultados ao longo da corrida. É cedo para dizer como será o campeonato; vamos levar os pontos e continuar trabalhando."
         },
         {
           "type": "image",
-          "asset": "assets/bh2027-corrida-os-4-primeiros.webp",
-          "image": "assets/bh2027-corrida-os-4-primeiros.webp",
-          "url": "assets/bh2027-corrida-os-4-primeiros.webp",
-          "caption": "Corrida · Pelotão da frente (Replay tratado por IA)"
+          "image": "assets/bh2027-gerar-parc-ferme.webp",
+          "asset": "assets/bh2027-gerar-parc-ferme.webp",
+          "caption": "Cerimônias · Parque fechado"
         },
         {
           "type": "p",
-          "text": "Cobertura do campeonato simulado PCWE. Imagens de replay tratadas por IA e reconstruções ilustrativas identificadas na galeria."
+          "text": "A coletiva terminou com os três primeiros do campeonato separados por onze pontos. A próxima oportunidade de confronto será em Bathurst."
         }
       ]
     },
     {
-      "id": "PCWE-BH-2027-06",
+      "id": "PCWE-BH-2027-14",
       "date": "2027-02-21",
-      "title": "Prestes destaca consistência e experiência após estreia",
-      "subtitle": "Brasileiro analisa os desafios de sua primeira etapa mundial.",
-      "category": "Entrevistas",
-      "asset": "assets/bh2027-gerar-entrevista-prestes.webp",
-      "image": "assets/bh2027-gerar-entrevista-prestes.webp",
+      "title": "Sakhir em imagens: a noite que abriu o campeonato mundial",
+      "subtitle": "Da formação do grid à bandeirada, os principais registros da etapa inaugural.",
+      "category": "Paddock",
+      "author": "Redação fotográfica",
       "authors": [],
-      "author": "Redação PCWE",
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-corrida-bahrein-aereo.webp",
+      "asset": "assets/bh2027-corrida-bahrein-aereo.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O Bahrain International Circuit recebeu os 20 carros da primeira etapa da PCWE. A reta principal iluminada e o contraste entre as luzes da pista e o céu noturno marcaram o cenário da abertura."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-torre-reta-principal.webp",
+          "asset": "assets/bh2027-corrida-torre-reta-principal.webp",
+          "caption": "Corrida · Torre e reta principal iluminadas"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-grid-alinhado-largada.webp",
+          "asset": "assets/bh2027-corrida-grid-alinhado-largada.webp",
+          "caption": "Corrida · Grid de largada"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-caos-curva-2.webp",
+          "asset": "assets/bh2027-corrida-caos-curva-2.webp",
+          "caption": "Corrida · Pelotão na curva 2"
+        },
+        {
+          "type": "p",
+          "text": "A sessão de classificação havia definido a primeira fila da Manthey no dia anterior. Na corrida, todos os pilotos chegaram à bandeirada, com a disputa entre os líderes e as batalhas no pelotão intermediário compondo o registro visual da etapa."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-ten-voorde-2.webp",
+          "asset": "assets/bh2027-classificacao-ten-voorde-2.webp",
+          "caption": "Classificação · Porsche #25 em classificação"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-bandeirada.webp",
+          "asset": "assets/bh2027-corrida-bandeirada.webp",
+          "caption": "Corrida · Bandeirada da corrida"
+        },
+        {
+          "type": "p",
+          "text": "O álbum do GP reúne 40 imagens, incluindo os momentos de pista e as cerimônias do fim de semana."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-02",
+      "date": "2027-02-20",
+      "title": "Ten Voorde conquista a primeira pole da PCWE",
+      "subtitle": "Manthey ocupa a primeira fila; seis pilotos ficam a pouco mais de um segundo da referência.",
+      "category": "Paddock",
+      "author": "James Mitchell",
+      "authors": [],
       "media": "PCWE Media",
       "format": "standard",
       "preview": false,
       "drivers": [
-        "Carlos Prestes"
+        "Larry ten Voorde",
+        "Fernando Alonso",
+        "Robert de Haan",
+        "Sebastian Vettel"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Rutronik Racing",
+        "Absolute Racing"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027"
+      ],
+      "image": "assets/bh2027-gerar-ten-voorde-pole.webp",
+      "asset": "assets/bh2027-gerar-ten-voorde-pole.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Larry ten Voorde registrou 2:03.014 na sessão de 15 minutos em Sakhir. Fernando Alonso ficou a 0,271 segundo, enquanto Robert de Haan terminou a 0,345. A Manthey garantiu a primeira fila da estreia do campeonato, com a Rutronik em posição de atacar na largada."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-ten-voorde.webp",
+          "asset": "assets/bh2027-classificacao-ten-voorde.webp",
+          "caption": "Classificação · Ten Voorde em classificação"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-alonso.webp",
+          "asset": "assets/bh2027-classificacao-alonso.webp",
+          "caption": "Classificação · Alonso em classificação"
+        },
+        {
+          "type": "p",
+          "text": "Gianmarco Quaresmini e Alessandro Ghiretti colocaram a Absolute em quarto e quinto, separados por 91 milésimos. Vettel fechou os seis primeiros com 2:04.031. Entre o primeiro e o sexto, a diferença foi de 1,017 segundo."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-de-haan.webp",
+          "asset": "assets/bh2027-classificacao-de-haan.webp",
+          "caption": "Classificação · De Haan em classificação"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-vettel.webp",
+          "asset": "assets/bh2027-classificacao-vettel.webp",
+          "caption": "Classificação · Vettel em classificação"
+        },
+        {
+          "type": "p",
+          "text": "A pole garante um ponto ao vencedor da classificação. A vantagem no sábado, entretanto, não resolve as exigências de uma corrida de 20 carros: tráfego, ritmo e capacidade de defender posição terão peso próprio na prova de domingo."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-BH-2027-12",
+      "date": "2027-02-20",
+      "title": "Prestes coloca a KÜS na quarta fila em sua primeira classificação",
+      "subtitle": "Brasileiro supera Van Lagen por 1,481 segundo e parte do oitavo lugar.",
+      "category": "Análises",
+      "author": "Rafael Monteiro",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Jaap van Lagen"
       ],
       "teams": [
         "KÜS Team75 Bernhard"
@@ -320,32 +844,34 @@
         1
       ],
       "tags": [
-        "Bahrein",
         "Temporada 2027"
       ],
+      "image": "assets/bh2027-classificacao-prestes.webp",
+      "asset": "assets/bh2027-classificacao-prestes.webp",
       "blocks": [
         {
           "type": "p",
-          "text": "Na coletiva após a corrida, Carlos Prestes destacou a consistência como uma qualidade de sua pilotagem e apontou a experiência de pista como aspecto a desenvolver."
-        },
-        {
-          "type": "p",
-          "text": "O brasileiro também demonstrou respeito pela trajetória dos adversários e explicou que decisões de ultrapassagem na última volta dependem das circunstâncias da disputa."
+          "text": "O #9 registrou 2:04.523 em sua estreia na classificação da PCWE. A marca deixou Carlos Prestes em oitavo, apenas 0,038 segundo à frente de Ricardo Feller e 0,096 atrás de Flynt Schuring."
         },
         {
           "type": "image",
-          "asset": "assets/bh2027-classificacao-prestes-2.webp",
           "image": "assets/bh2027-classificacao-prestes-2.webp",
-          "url": "assets/bh2027-classificacao-prestes-2.webp",
-          "caption": "Classificação · Porsche #9 em classificação (Replay tratado por IA)"
+          "asset": "assets/bh2027-classificacao-prestes-2.webp",
+          "caption": "Classificação · Porsche #9 em classificação"
         },
         {
           "type": "p",
-          "text": "A estreia terminou em 13º, sem pontos, mas com a distância integral da corrida completada."
+          "text": "Jaap van Lagen marcou 2:06.004 e terminou em 15º. A diferença entre os companheiros foi de 1,481 segundo. Para a KÜS, colocar um carro na quarta fila representa uma oportunidade de disputar posições próximas da zona de pontos."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-saida-box.webp",
+          "asset": "assets/bh2027-classificacao-saida-box.webp",
+          "caption": "Classificação · Saída dos boxes"
         },
         {
           "type": "p",
-          "text": "Cobertura do campeonato simulado PCWE. Imagens de replay tratadas por IA e reconstruções ilustrativas identificadas na galeria."
+          "text": "A classificação isolada não permite prever o desempenho em corrida. A estreia exigirá administrar tráfego, manter ritmo e completar a prova sem incidentes."
         }
       ]
     },

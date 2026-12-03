@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "revision": 4,
+  "revision": 5,
   "results": {
     "1": {
       "classificacao": {
@@ -737,7 +737,7 @@
   "gallery": [
     {
       "id": "bh2027-gerar-podium",
-      "title": "Cerimônias · Pódio do Bahrein (Ilustração gerada por IA)",
+      "title": "Cerimônias · Pódio do Bahrein",
       "url": "assets/bh2027-gerar-podium.webp",
       "gp": 1,
       "album": "gp-1",
@@ -753,7 +753,7 @@
     },
     {
       "id": "bh2027-corrida-grid-alinhado-drone",
-      "title": "Corrida · Grid de largada em vista aérea (Replay tratado por IA)",
+      "title": "Corrida · Grid de largada em vista aérea",
       "url": "assets/bh2027-corrida-grid-alinhado-drone.webp",
       "gp": 1,
       "album": "gp-1",
@@ -765,7 +765,7 @@
     },
     {
       "id": "bh2027-gerar-ten-voorde-com-trofeu",
-      "title": "Cerimônias · Ten Voorde com o troféu (Ilustração gerada por IA)",
+      "title": "Cerimônias · Ten Voorde com o troféu",
       "url": "assets/bh2027-gerar-ten-voorde-com-trofeu.webp",
       "gp": 1,
       "album": "gp-1",
@@ -779,7 +779,7 @@
     },
     {
       "id": "bh2027-corrida-bahrein-aereo",
-      "title": "Corrida · Vista aérea do circuito (Replay tratado por IA)",
+      "title": "Corrida · Vista aérea do circuito",
       "url": "assets/bh2027-corrida-bahrein-aereo.webp",
       "gp": 1,
       "album": "gp-1",
@@ -791,7 +791,7 @@
     },
     {
       "id": "bh2027-gerar-celebracao-mantley",
-      "title": "Cerimônias · Celebração da Manthey (Ilustração gerada por IA)",
+      "title": "Cerimônias · Celebração da Manthey",
       "url": "assets/bh2027-gerar-celebracao-mantley.webp",
       "gp": 1,
       "album": "gp-1",
@@ -806,7 +806,7 @@
     },
     {
       "id": "bh2027-corrida-largada-na-reta",
-      "title": "Corrida · Largada na reta principal (Replay tratado por IA)",
+      "title": "Corrida · Largada na reta principal",
       "url": "assets/bh2027-corrida-largada-na-reta.webp",
       "gp": 1,
       "album": "gp-1",
@@ -818,7 +818,7 @@
     },
     {
       "id": "bh2027-gerar-ten-voorde-pole",
-      "title": "Cerimônias · Celebração da pole position (Ilustração gerada por IA)",
+      "title": "Cerimônias · Celebração da pole position",
       "url": "assets/bh2027-gerar-ten-voorde-pole.webp",
       "gp": 1,
       "album": "gp-1",
@@ -832,7 +832,7 @@
     },
     {
       "id": "bh2027-corrida-carro-fernando-alonso",
-      "title": "Corrida · Porsche #14 de Alonso (Replay tratado por IA)",
+      "title": "Corrida · Porsche #14 de Alonso",
       "url": "assets/bh2027-corrida-carro-fernando-alonso.webp",
       "gp": 1,
       "album": "gp-1",
@@ -846,7 +846,7 @@
     },
     {
       "id": "bh2027-classificacao-alonso",
-      "title": "Classificação · Alonso em classificação (Replay tratado por IA)",
+      "title": "Classificação · Alonso em classificação",
       "url": "assets/bh2027-classificacao-alonso.webp",
       "gp": 1,
       "album": "gp-1",
@@ -860,7 +860,7 @@
     },
     {
       "id": "bh2027-classificacao-de-haan",
-      "title": "Classificação · De Haan em classificação (Replay tratado por IA)",
+      "title": "Classificação · De Haan em classificação",
       "url": "assets/bh2027-classificacao-de-haan.webp",
       "gp": 1,
       "album": "gp-1",
@@ -874,7 +874,7 @@
     },
     {
       "id": "bh2027-classificacao-prestes-2",
-      "title": "Classificação · Porsche #9 em classificação (Replay tratado por IA)",
+      "title": "Classificação · Porsche #9 em classificação",
       "url": "assets/bh2027-classificacao-prestes-2.webp",
       "gp": 1,
       "album": "gp-1",
@@ -888,7 +888,7 @@
     },
     {
       "id": "bh2027-classificacao-prestes",
-      "title": "Classificação · Prestes em classificação (Replay tratado por IA)",
+      "title": "Classificação · Prestes em classificação",
       "url": "assets/bh2027-classificacao-prestes.webp",
       "gp": 1,
       "album": "gp-1",
@@ -902,7 +902,7 @@
     },
     {
       "id": "bh2027-classificacao-saida-box",
-      "title": "Classificação · Saída dos boxes (Replay tratado por IA)",
+      "title": "Classificação · Saída dos boxes",
       "url": "assets/bh2027-classificacao-saida-box.webp",
       "gp": 1,
       "album": "gp-1",
@@ -914,7 +914,7 @@
     },
     {
       "id": "bh2027-classificacao-ten-voorde-2",
-      "title": "Classificação · Porsche #25 em classificação (Replay tratado por IA)",
+      "title": "Classificação · Porsche #25 em classificação",
       "url": "assets/bh2027-classificacao-ten-voorde-2.webp",
       "gp": 1,
       "album": "gp-1",
@@ -928,7 +928,7 @@
     },
     {
       "id": "bh2027-classificacao-ten-voorde",
-      "title": "Classificação · Ten Voorde em classificação (Replay tratado por IA)",
+      "title": "Classificação · Ten Voorde em classificação",
       "url": "assets/bh2027-classificacao-ten-voorde.webp",
       "gp": 1,
       "album": "gp-1",
@@ -942,7 +942,7 @@
     },
     {
       "id": "bh2027-classificacao-vettel",
-      "title": "Classificação · Vettel em classificação (Replay tratado por IA)",
+      "title": "Classificação · Vettel em classificação",
       "url": "assets/bh2027-classificacao-vettel.webp",
       "gp": 1,
       "album": "gp-1",
@@ -956,7 +956,7 @@
     },
     {
       "id": "bh2027-corrida-mantley-race",
-      "title": "Corrida · Manthey Racing (Replay tratado por IA)",
+      "title": "Corrida · Manthey Racing",
       "url": "assets/bh2027-corrida-mantley-race.webp",
       "gp": 1,
       "album": "gp-1",
@@ -968,7 +968,7 @@
     },
     {
       "id": "bh2027-corrida-van-lagen-fundo-do-grid",
-      "title": "Corrida · Porsche #17 de Van Lagen (Replay tratado por IA)",
+      "title": "Corrida · Porsche #17 de Van Lagen",
       "url": "assets/bh2027-corrida-van-lagen-fundo-do-grid.webp",
       "gp": 1,
       "album": "gp-1",
@@ -982,7 +982,7 @@
     },
     {
       "id": "bh2027-corrida-bandeirada",
-      "title": "Corrida · Bandeirada da corrida (Replay tratado por IA)",
+      "title": "Corrida · Bandeirada da corrida",
       "url": "assets/bh2027-corrida-bandeirada.webp",
       "gp": 1,
       "album": "gp-1",
@@ -994,7 +994,7 @@
     },
     {
       "id": "bh2027-corrida-briga-pelotao-do-meio",
-      "title": "Corrida · Disputa no pelotão intermediário (Replay tratado por IA)",
+      "title": "Corrida · Disputa no pelotão intermediário",
       "url": "assets/bh2027-corrida-briga-pelotao-do-meio.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1006,7 +1006,7 @@
     },
     {
       "id": "bh2027-corrida-caos-curva-1",
-      "title": "Corrida · Pelotão na curva 1 (Replay tratado por IA)",
+      "title": "Corrida · Pelotão na curva 1",
       "url": "assets/bh2027-corrida-caos-curva-1.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1018,7 +1018,7 @@
     },
     {
       "id": "bh2027-corrida-caos-curva-2",
-      "title": "Corrida · Pelotão na curva 2 (Replay tratado por IA)",
+      "title": "Corrida · Pelotão na curva 2",
       "url": "assets/bh2027-corrida-caos-curva-2.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1030,7 +1030,7 @@
     },
     {
       "id": "bh2027-corrida-carros-da-kus",
-      "title": "Corrida · Porsches da KÜS Team75 (Replay tratado por IA)",
+      "title": "Corrida · Porsches da KÜS Team75",
       "url": "assets/bh2027-corrida-carros-da-kus.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1045,7 +1045,7 @@
     },
     {
       "id": "bh2027-corrida-grid-alinhado-largada",
-      "title": "Corrida · Grid de largada (Replay tratado por IA)",
+      "title": "Corrida · Grid de largada",
       "url": "assets/bh2027-corrida-grid-alinhado-largada.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1057,7 +1057,7 @@
     },
     {
       "id": "bh2027-corrida-herberth",
-      "title": "Corrida · Herberth Motorsport (Replay tratado por IA)",
+      "title": "Corrida · Herberth Motorsport",
       "url": "assets/bh2027-corrida-herberth.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "bh2027-corrida-incidente-prestes",
-      "title": "Corrida · Incidente do Porsche #9 (Replay tratado por IA)",
+      "title": "Corrida · Incidente do Porsche #9",
       "url": "assets/bh2027-corrida-incidente-prestes.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": "bh2027-corrida-lionspeed",
-      "title": "Corrida · Lionspeed GP (Replay tratado por IA)",
+      "title": "Corrida · Lionspeed GP",
       "url": "assets/bh2027-corrida-lionspeed.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1095,7 +1095,7 @@
     },
     {
       "id": "bh2027-corrida-os-4-primeiros",
-      "title": "Corrida · Pelotão da frente (Replay tratado por IA)",
+      "title": "Corrida · Pelotão da frente",
       "url": "assets/bh2027-corrida-os-4-primeiros.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "bh2027-corrida-prestes-e-eoverhaus",
-      "title": "Corrida · Disputa entre Prestes e Oeverhaus (Replay tratado por IA)",
+      "title": "Corrida · Disputa entre Prestes e Oeverhaus",
       "url": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1127,7 +1127,7 @@
     },
     {
       "id": "bh2027-corrida-prestes-pino-t1",
-      "title": "Corrida · Porsche #9 e o balizador (Replay tratado por IA)",
+      "title": "Corrida · Porsche #9 e o balizador",
       "url": "assets/bh2027-corrida-prestes-pino-t1.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1141,7 +1141,7 @@
     },
     {
       "id": "bh2027-corrida-prestes-tocando-na-barreira",
-      "title": "Corrida · Porsche #9 junto à barreira (Replay tratado por IA)",
+      "title": "Corrida · Porsche #9 junto à barreira",
       "url": "assets/bh2027-corrida-prestes-tocando-na-barreira.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1155,7 +1155,7 @@
     },
     {
       "id": "bh2027-corrida-prestes-x-maxson",
-      "title": "Corrida · Disputa entre Prestes e Maxson (Replay tratado por IA)",
+      "title": "Corrida · Disputa entre Prestes e Maxson",
       "url": "assets/bh2027-corrida-prestes-x-maxson.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1170,7 +1170,7 @@
     },
     {
       "id": "bh2027-corrida-saintlogic",
-      "title": "Corrida · Saintéloc Racing (Replay tratado por IA)",
+      "title": "Corrida · Saintéloc Racing",
       "url": "assets/bh2027-corrida-saintlogic.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1182,7 +1182,7 @@
     },
     {
       "id": "bh2027-corrida-ten-voorde-2",
-      "title": "Corrida · Porsche #25 durante a corrida (Replay tratado por IA)",
+      "title": "Corrida · Porsche #25 durante a corrida",
       "url": "assets/bh2027-corrida-ten-voorde-2.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1196,7 +1196,7 @@
     },
     {
       "id": "bh2027-corrida-torre-reta-principal",
-      "title": "Corrida · Torre e reta principal iluminadas (Replay tratado por IA)",
+      "title": "Corrida · Torre e reta principal iluminadas",
       "url": "assets/bh2027-corrida-torre-reta-principal.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1208,7 +1208,7 @@
     },
     {
       "id": "bh2027-gerar-coletiva-pos-gp",
-      "title": "Cerimônias · Coletiva pós-GP (Ilustração gerada por IA)",
+      "title": "Cerimônias · Coletiva pós-GP",
       "url": "assets/bh2027-gerar-coletiva-pos-gp.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1224,7 +1224,7 @@
     },
     {
       "id": "bh2027-gerar-trofeu-pcwe-grande-premio-do-bahrein",
-      "title": "Cerimônias · Troféu do Grande Prêmio (Ilustração gerada por IA)",
+      "title": "Cerimônias · Troféu do Grande Prêmio",
       "url": "assets/bh2027-gerar-trofeu-pcwe-grande-premio-do-bahrein.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1236,7 +1236,7 @@
     },
     {
       "id": "bh2027-gerar-champagne-no-podium",
-      "title": "Cerimônias · Celebração no pódio (Ilustração gerada por IA)",
+      "title": "Cerimônias · Celebração no pódio",
       "url": "assets/bh2027-gerar-champagne-no-podium.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "bh2027-gerar-entrevista-prestes",
-      "title": "Cerimônias · Entrevista pós-corrida de Prestes (Ilustração gerada por IA)",
+      "title": "Cerimônias · Carlos Prestes na zona de entrevistas",
       "url": "assets/bh2027-gerar-entrevista-prestes.webp",
       "gp": 1,
       "album": "gp-1",
@@ -1266,7 +1266,7 @@
     },
     {
       "id": "bh2027-gerar-parc-ferme",
-      "title": "Cerimônias · Parque fechado (Ilustração gerada por IA)",
+      "title": "Cerimônias · Parque fechado",
       "url": "assets/bh2027-gerar-parc-ferme.webp",
       "gp": 1,
       "album": "gp-1",
