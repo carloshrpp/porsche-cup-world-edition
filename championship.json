@@ -1,7 +1,739 @@
 {
   "season": 2027,
-  "revision": 2,
-  "results": {},
+  "revision": 3,
+  "results": {
+    "1": {
+      "classificacao": {
+        "rows": [
+          {
+            "pos": 1,
+            "no": "25",
+            "driver": "Larry ten Voorde",
+            "team": "Manthey Racing",
+            "time": "2:03.014",
+            "gap": "—",
+            "laps": 7
+          },
+          {
+            "pos": 2,
+            "no": "14",
+            "driver": "Fernando Alonso",
+            "team": "Manthey Racing",
+            "time": "2:03.285",
+            "gap": "+0.271",
+            "laps": 7
+          },
+          {
+            "pos": 3,
+            "no": "2",
+            "driver": "Robert de Haan",
+            "team": "Rutronik Racing",
+            "time": "2:03.359",
+            "gap": "+0.345",
+            "laps": 6
+          },
+          {
+            "pos": 4,
+            "no": "32",
+            "driver": "Gianmarco Quaresmini",
+            "team": "Absolute Racing",
+            "time": "2:03.687",
+            "gap": "+0.673",
+            "laps": 7
+          },
+          {
+            "pos": 5,
+            "no": "11",
+            "driver": "Alessandro Ghiretti",
+            "team": "Absolute Racing",
+            "time": "2:03.778",
+            "gap": "+0.764",
+            "laps": 6
+          },
+          {
+            "pos": 6,
+            "no": "5",
+            "driver": "Sebastian Vettel",
+            "team": "Rutronik Racing",
+            "time": "2:04.031",
+            "gap": "+1.017",
+            "laps": 6
+          },
+          {
+            "pos": 7,
+            "no": "31",
+            "driver": "Flynt Schuring",
+            "team": "Proton Competition",
+            "time": "2:04.427",
+            "gap": "+1.413",
+            "laps": 6
+          },
+          {
+            "pos": 8,
+            "no": "09",
+            "driver": "Carlos Prestes",
+            "team": "KÜS Team75 Bernhard",
+            "time": "2:04.523",
+            "gap": "+1.509",
+            "laps": 4
+          },
+          {
+            "pos": 9,
+            "no": "90",
+            "driver": "Ricardo Feller",
+            "team": "Emil Frey Racing",
+            "time": "2:04.561",
+            "gap": "+1.547",
+            "laps": 6
+          },
+          {
+            "pos": 10,
+            "no": "54",
+            "driver": "Sven Müller",
+            "team": "Saintéloc Racing",
+            "time": "2:04.910",
+            "gap": "+1.896",
+            "laps": 7
+          },
+          {
+            "pos": 11,
+            "no": "15",
+            "driver": "Theo Oeverhaus",
+            "team": "Proton Competition",
+            "time": "2:05.078",
+            "gap": "+2.064",
+            "laps": 6
+          },
+          {
+            "pos": 12,
+            "no": "74",
+            "driver": "Marvin Klein",
+            "team": "Saintéloc Racing",
+            "time": "2:05.213",
+            "gap": "+2.199",
+            "laps": 5
+          },
+          {
+            "pos": 13,
+            "no": "12",
+            "driver": "Harri Jones",
+            "team": "Lionspeed GP",
+            "time": "2:05.594",
+            "gap": "+2.580",
+            "laps": 6
+          },
+          {
+            "pos": 14,
+            "no": "38",
+            "driver": "Simone Iaquinta",
+            "team": "Dinamic GT",
+            "time": "2:05.637",
+            "gap": "+2.623",
+            "laps": 7
+          },
+          {
+            "pos": 15,
+            "no": "17",
+            "driver": "Jaap van Lagen",
+            "team": "KÜS Team75 Bernhard",
+            "time": "2:06.004",
+            "gap": "+2.990",
+            "laps": 5
+          },
+          {
+            "pos": 16,
+            "no": "35",
+            "driver": "Callum Voisin",
+            "team": "Herberth Motorsport",
+            "time": "2:06.139",
+            "gap": "+3.125",
+            "laps": 6
+          },
+          {
+            "pos": 17,
+            "no": "67",
+            "driver": "Stephen Jelley",
+            "team": "Herberth Motorsport",
+            "time": "2:06.170",
+            "gap": "+3.156",
+            "laps": 5
+          },
+          {
+            "pos": 18,
+            "no": "66",
+            "driver": "Marco Giltrap",
+            "team": "Dinamic GT",
+            "time": "2:06.215",
+            "gap": "+3.201",
+            "laps": 6
+          },
+          {
+            "pos": 19,
+            "no": "77",
+            "driver": "Tyler Maxson",
+            "team": "Lionspeed GP",
+            "time": "2:06.392",
+            "gap": "+3.378",
+            "laps": 5
+          },
+          {
+            "pos": 20,
+            "no": "98",
+            "driver": "Dorian Boccolacci",
+            "team": "Emil Frey Racing",
+            "time": "2:07.379",
+            "gap": "+4.365",
+            "laps": 5
+          }
+        ],
+        "notes": [],
+        "status": "Homologado"
+      },
+      "grid": {
+        "rows": [
+          {
+            "pos": 1,
+            "no": "25",
+            "driver": "Larry ten Voorde",
+            "team": "Manthey Racing",
+            "time": "2:03.014"
+          },
+          {
+            "pos": 2,
+            "no": "14",
+            "driver": "Fernando Alonso",
+            "team": "Manthey Racing",
+            "time": "2:03.285"
+          },
+          {
+            "pos": 3,
+            "no": "2",
+            "driver": "Robert de Haan",
+            "team": "Rutronik Racing",
+            "time": "2:03.359"
+          },
+          {
+            "pos": 4,
+            "no": "32",
+            "driver": "Gianmarco Quaresmini",
+            "team": "Absolute Racing",
+            "time": "2:03.687"
+          },
+          {
+            "pos": 5,
+            "no": "11",
+            "driver": "Alessandro Ghiretti",
+            "team": "Absolute Racing",
+            "time": "2:03.778"
+          },
+          {
+            "pos": 6,
+            "no": "5",
+            "driver": "Sebastian Vettel",
+            "team": "Rutronik Racing",
+            "time": "2:04.031"
+          },
+          {
+            "pos": 7,
+            "no": "31",
+            "driver": "Flynt Schuring",
+            "team": "Proton Competition",
+            "time": "2:04.427"
+          },
+          {
+            "pos": 8,
+            "no": "09",
+            "driver": "Carlos Prestes",
+            "team": "KÜS Team75 Bernhard",
+            "time": "2:04.523"
+          },
+          {
+            "pos": 9,
+            "no": "90",
+            "driver": "Ricardo Feller",
+            "team": "Emil Frey Racing",
+            "time": "2:04.561"
+          },
+          {
+            "pos": 10,
+            "no": "54",
+            "driver": "Sven Müller",
+            "team": "Saintéloc Racing",
+            "time": "2:04.910"
+          },
+          {
+            "pos": 11,
+            "no": "15",
+            "driver": "Theo Oeverhaus",
+            "team": "Proton Competition",
+            "time": "2:05.078"
+          },
+          {
+            "pos": 12,
+            "no": "74",
+            "driver": "Marvin Klein",
+            "team": "Saintéloc Racing",
+            "time": "2:05.213"
+          },
+          {
+            "pos": 13,
+            "no": "12",
+            "driver": "Harri Jones",
+            "team": "Lionspeed GP",
+            "time": "2:05.594"
+          },
+          {
+            "pos": 14,
+            "no": "38",
+            "driver": "Simone Iaquinta",
+            "team": "Dinamic GT",
+            "time": "2:05.637"
+          },
+          {
+            "pos": 15,
+            "no": "17",
+            "driver": "Jaap van Lagen",
+            "team": "KÜS Team75 Bernhard",
+            "time": "2:06.004"
+          },
+          {
+            "pos": 16,
+            "no": "35",
+            "driver": "Callum Voisin",
+            "team": "Herberth Motorsport",
+            "time": "2:06.139"
+          },
+          {
+            "pos": 17,
+            "no": "67",
+            "driver": "Stephen Jelley",
+            "team": "Herberth Motorsport",
+            "time": "2:06.170"
+          },
+          {
+            "pos": 18,
+            "no": "66",
+            "driver": "Marco Giltrap",
+            "team": "Dinamic GT",
+            "time": "2:06.215"
+          },
+          {
+            "pos": 19,
+            "no": "77",
+            "driver": "Tyler Maxson",
+            "team": "Lionspeed GP",
+            "time": "2:06.392"
+          },
+          {
+            "pos": 20,
+            "no": "98",
+            "driver": "Dorian Boccolacci",
+            "team": "Emil Frey Racing",
+            "time": "2:07.379"
+          }
+        ],
+        "notes": [],
+        "status": "Homologado"
+      },
+      "voltas-rapidas": {
+        "rows": [
+          {
+            "pos": 1,
+            "no": "14",
+            "driver": "Fernando Alonso",
+            "team": "Manthey Racing",
+            "time": "2:03.314",
+            "gap": "—",
+            "lap": 5
+          },
+          {
+            "pos": 2,
+            "no": "2",
+            "driver": "Robert de Haan",
+            "team": "Rutronik Racing",
+            "time": "2:03.317",
+            "gap": "+0.003",
+            "lap": 15
+          },
+          {
+            "pos": 3,
+            "no": "25",
+            "driver": "Larry ten Voorde",
+            "team": "Manthey Racing",
+            "time": "2:03.371",
+            "gap": "+0.057",
+            "lap": 17
+          },
+          {
+            "pos": 4,
+            "no": "5",
+            "driver": "Sebastian Vettel",
+            "team": "Rutronik Racing",
+            "time": "2:03.674",
+            "gap": "+0.360",
+            "lap": 7
+          },
+          {
+            "pos": 5,
+            "no": "15",
+            "driver": "Theo Oeverhaus",
+            "team": "Proton Competition",
+            "time": "2:03.706",
+            "gap": "+0.392",
+            "lap": 6
+          },
+          {
+            "pos": 6,
+            "no": "11",
+            "driver": "Alessandro Ghiretti",
+            "team": "Absolute Racing",
+            "time": "2:03.860",
+            "gap": "+0.546",
+            "lap": 7
+          },
+          {
+            "pos": 7,
+            "no": "31",
+            "driver": "Flynt Schuring",
+            "team": "Proton Competition",
+            "time": "2:03.906",
+            "gap": "+0.592",
+            "lap": 8
+          },
+          {
+            "pos": 8,
+            "no": "32",
+            "driver": "Gianmarco Quaresmini",
+            "team": "Absolute Racing",
+            "time": "2:03.950",
+            "gap": "+0.636",
+            "lap": 7
+          },
+          {
+            "pos": 9,
+            "no": "90",
+            "driver": "Ricardo Feller",
+            "team": "Emil Frey Racing",
+            "time": "2:04.206",
+            "gap": "+0.892",
+            "lap": 11
+          },
+          {
+            "pos": 10,
+            "no": "09",
+            "driver": "Carlos Prestes",
+            "team": "KÜS Team75 Bernhard",
+            "time": "2:04.604",
+            "gap": "+1.290",
+            "lap": 12
+          },
+          {
+            "pos": 11,
+            "no": "98",
+            "driver": "Dorian Boccolacci",
+            "team": "Emil Frey Racing",
+            "time": "2:04.883",
+            "gap": "+1.569",
+            "lap": 13
+          },
+          {
+            "pos": 12,
+            "no": "74",
+            "driver": "Marvin Klein",
+            "team": "Saintéloc Racing",
+            "time": "2:05.054",
+            "gap": "+1.740",
+            "lap": 18
+          },
+          {
+            "pos": 13,
+            "no": "77",
+            "driver": "Tyler Maxson",
+            "team": "Lionspeed GP",
+            "time": "2:05.116",
+            "gap": "+1.802",
+            "lap": 18
+          },
+          {
+            "pos": 14,
+            "no": "54",
+            "driver": "Sven Müller",
+            "team": "Saintéloc Racing",
+            "time": "2:05.181",
+            "gap": "+1.867",
+            "lap": 11
+          },
+          {
+            "pos": 15,
+            "no": "38",
+            "driver": "Simone Iaquinta",
+            "team": "Dinamic GT",
+            "time": "2:05.379",
+            "gap": "+2.065",
+            "lap": 13
+          },
+          {
+            "pos": 16,
+            "no": "35",
+            "driver": "Callum Voisin",
+            "team": "Herberth Motorsport",
+            "time": "2:05.485",
+            "gap": "+2.171",
+            "lap": 20
+          },
+          {
+            "pos": 17,
+            "no": "67",
+            "driver": "Stephen Jelley",
+            "team": "Herberth Motorsport",
+            "time": "2:05.565",
+            "gap": "+2.251",
+            "lap": 5
+          },
+          {
+            "pos": 18,
+            "no": "12",
+            "driver": "Harri Jones",
+            "team": "Lionspeed GP",
+            "time": "2:05.570",
+            "gap": "+2.256",
+            "lap": 16
+          },
+          {
+            "pos": 19,
+            "no": "66",
+            "driver": "Marco Giltrap",
+            "team": "Dinamic GT",
+            "time": "2:05.590",
+            "gap": "+2.276",
+            "lap": 16
+          },
+          {
+            "pos": 20,
+            "no": "17",
+            "driver": "Jaap van Lagen",
+            "team": "KÜS Team75 Bernhard",
+            "time": "2:05.767",
+            "gap": "+2.453",
+            "lap": 14
+          }
+        ],
+        "notes": [],
+        "status": "Homologado"
+      },
+      "corrida": {
+        "rows": [
+          {
+            "pos": 1,
+            "no": "25",
+            "driver": "Larry ten Voorde",
+            "team": "Manthey Racing",
+            "laps": 20,
+            "time": "41:20.640",
+            "gap": "—",
+            "points": 26
+          },
+          {
+            "pos": 2,
+            "no": "14",
+            "driver": "Fernando Alonso",
+            "team": "Manthey Racing",
+            "laps": 20,
+            "time": "+2.168",
+            "gap": "+2.168",
+            "points": 19
+          },
+          {
+            "pos": 3,
+            "no": "2",
+            "driver": "Robert de Haan",
+            "team": "Rutronik Racing",
+            "laps": 20,
+            "time": "+7.031",
+            "gap": "+7.031",
+            "points": 15
+          },
+          {
+            "pos": 4,
+            "no": "5",
+            "driver": "Sebastian Vettel",
+            "team": "Rutronik Racing",
+            "laps": 20,
+            "time": "+24.193",
+            "gap": "+24.193",
+            "points": 12
+          },
+          {
+            "pos": 5,
+            "no": "11",
+            "driver": "Alessandro Ghiretti",
+            "team": "Absolute Racing",
+            "laps": 20,
+            "time": "+24.754",
+            "gap": "+24.754",
+            "points": 10
+          },
+          {
+            "pos": 6,
+            "no": "32",
+            "driver": "Gianmarco Quaresmini",
+            "team": "Absolute Racing",
+            "laps": 20,
+            "time": "+25.522",
+            "gap": "+25.522",
+            "points": 8
+          },
+          {
+            "pos": 7,
+            "no": "15",
+            "driver": "Theo Oeverhaus",
+            "team": "Proton Competition",
+            "laps": 20,
+            "time": "+26.162",
+            "gap": "+26.162",
+            "points": 6
+          },
+          {
+            "pos": 8,
+            "no": "31",
+            "driver": "Flynt Schuring",
+            "team": "Proton Competition",
+            "laps": 20,
+            "time": "+26.769",
+            "gap": "+26.769",
+            "points": 4
+          },
+          {
+            "pos": 9,
+            "no": "90",
+            "driver": "Ricardo Feller",
+            "team": "Emil Frey Racing",
+            "laps": 20,
+            "time": "+28.374",
+            "gap": "+28.374",
+            "points": 2
+          },
+          {
+            "pos": 10,
+            "no": "54",
+            "driver": "Sven Müller",
+            "team": "Saintéloc Racing",
+            "laps": 20,
+            "time": "+44.018",
+            "gap": "+44.018",
+            "points": 1
+          },
+          {
+            "pos": 11,
+            "no": "74",
+            "driver": "Marvin Klein",
+            "team": "Saintéloc Racing",
+            "laps": 20,
+            "time": "+44.712",
+            "gap": "+44.712",
+            "points": 0
+          },
+          {
+            "pos": 12,
+            "no": "38",
+            "driver": "Simone Iaquinta",
+            "team": "Dinamic GT",
+            "laps": 20,
+            "time": "+51.465",
+            "gap": "+51.465",
+            "points": 0
+          },
+          {
+            "pos": 13,
+            "no": "09",
+            "driver": "Carlos Prestes",
+            "team": "KÜS Team75 Bernhard",
+            "laps": 20,
+            "time": "+1:01.994",
+            "gap": "+1:01.994",
+            "points": 0
+          },
+          {
+            "pos": 14,
+            "no": "35",
+            "driver": "Callum Voisin",
+            "team": "Herberth Motorsport",
+            "laps": 20,
+            "time": "+1:04.823",
+            "gap": "+1:04.823",
+            "points": 0
+          },
+          {
+            "pos": 15,
+            "no": "98",
+            "driver": "Dorian Boccolacci",
+            "team": "Emil Frey Racing",
+            "laps": 20,
+            "time": "+1:05.534",
+            "gap": "+1:05.534",
+            "points": 0
+          },
+          {
+            "pos": 16,
+            "no": "66",
+            "driver": "Marco Giltrap",
+            "team": "Dinamic GT",
+            "laps": 20,
+            "time": "+1:06.780",
+            "gap": "+1:06.780",
+            "points": 0
+          },
+          {
+            "pos": 17,
+            "no": "67",
+            "driver": "Stephen Jelley",
+            "team": "Herberth Motorsport",
+            "laps": 20,
+            "time": "+1:07.496",
+            "gap": "+1:07.496",
+            "points": 0
+          },
+          {
+            "pos": 18,
+            "no": "12",
+            "driver": "Harri Jones",
+            "team": "Lionspeed GP",
+            "laps": 20,
+            "time": "+1:07.869",
+            "gap": "+1:07.869",
+            "points": 0
+          },
+          {
+            "pos": 19,
+            "no": "77",
+            "driver": "Tyler Maxson",
+            "team": "Lionspeed GP",
+            "laps": 20,
+            "time": "+1:08.829",
+            "gap": "+1:08.829",
+            "points": 0
+          },
+          {
+            "pos": 20,
+            "no": "17",
+            "driver": "Jaap van Lagen",
+            "team": "KÜS Team75 Bernhard",
+            "laps": 20,
+            "time": "+1:15.946",
+            "gap": "+1:15.946",
+            "points": 0
+          }
+        ],
+        "notes": [
+          "RD-HOM-2027-001 — classificação definitiva.",
+          "Incidente 001: Prestes / Oeverhaus — NFA.",
+          "Incidente 002: Maxson — +5 segundos, de P14 para P19. Penalidade incluída no resultado.",
+          "Pontuação inclui bônus de pole position (ten Voorde) e melhor volta (Alonso). Artigo 11 ratificado: bônus também contam para construtores."
+        ],
+        "status": "Homologado"
+      }
+    }
+  },
   "gallery": [],
   "calendar": [
     [
