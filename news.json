@@ -1,7 +1,129 @@
 {
   "season": 2027,
-  "revision": 5,
+  "revision": 7,
   "articles": [
+    {
+      "id": "PCWE-BH-2027-15",
+      "date": "2027-02-21",
+      "title": "Prestes lamenta estreia sem pontos e planeja uma abordagem mais cautelosa para Bathurst",
+      "subtitle": "Brasileiro analisa os contatos com Oeverhaus e Maxson, a recuperação até o 13º lugar e os limites do Porsche da KÜS.",
+      "category": "Entrevistas",
+      "author": "Rafael Monteiro",
+      "authors": [],
+      "media": "Motorsport Brasil",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Theo Oeverhaus",
+        "Tyler Maxson"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard",
+        "Proton Competition",
+        "Lionspeed GP"
+      ],
+      "gps": [
+        1
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bahrein",
+        "Pós-corrida"
+      ],
+      "image": "assets/bh2027-gerar-entrevista-prestes.webp",
+      "asset": "assets/bh2027-gerar-entrevista-prestes.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O oitavo lugar no grid alimentou a expectativa de pontos na estreia de Carlos Prestes. A corrida, porém, tomou outro rumo: o piloto da KÜS chegou à última posição, recuperou terreno e recebeu a bandeirada em 13º. Na zona de entrevistas do Bahrain International Circuit, o brasileiro conversou com Rafael Monteiro sobre os contatos em pista, a competitividade do #9 e a preparação para Mount Panorama."
+        },
+        {
+          "type": "heading",
+          "text": "Os incidentes"
+        },
+        {
+          "type": "p",
+          "text": "Rafael Monteiro — Carlos, sua estreia no campeonato mundial acabou sendo bastante movimentada. Você esteve envolvido em incidentes, chegou a ocupar a última posição e conseguiu recuperar terreno até terminar em 13º. Antes de falarmos sobre a recuperação, gostaria de ouvir sua versão dos acontecimentos. Como você avalia os incidentes e acredita que poderia ter feito algo diferente para evitá-los?"
+        },
+        {
+          "type": "quote",
+          "text": "Carlos Prestes — Foi uma longa corrida, a primeira da minha carreira. Com o Oeverhaus, acho que foi justo, os dois erraram e pena que acabei perdendo o controle com a reentrada dele na pista e caindo para último. Já com o Maxson, acho que podia ter sido evitado pela parte dele, mas estávamos a duas voltas do final, brigando bastante pela posição. Acho que houve um equívoco da parte dele, mas enfim, faz parte do show."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
+          "asset": "assets/bh2027-corrida-prestes-e-eoverhaus.webp",
+          "caption": "Prestes e Oeverhaus em disputa durante a corrida."
+        },
+        {
+          "type": "p",
+          "text": "A Direção de Prova encerrou a investigação do contato com Oeverhaus sem punições, por não identificar responsabilidade predominante. No caso de Maxson, a decisão oficial situa o contato na última volta e atribui ao piloto da Lionspeed a responsabilidade predominante, com cinco segundos de penalidade. Maxson caiu de 14º para 19º. A referência de Prestes a duas voltas do fim é o relato do piloto, não o registro oficial do momento do contato."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-prestes-x-maxson.webp",
+          "asset": "assets/bh2027-corrida-prestes-x-maxson.webp",
+          "caption": "Disputa entre os Porsches de Prestes e Maxson."
+        },
+        {
+          "type": "heading",
+          "text": "Recuperação sem pontos"
+        },
+        {
+          "type": "p",
+          "text": "Rafael Monteiro — Você caiu para a última posição, mas conseguiu recuperar terreno e terminar em P13. Na coletiva pré-corrida, você apontou a consistência como sua principal qualidade. Essa recuperação reforça sua confiança no próprio potencial ou fica a frustração de saber que poderia ter conquistado um resultado muito melhor sem os incidentes?"
+        },
+        {
+          "type": "quote",
+          "text": "Carlos Prestes — A frustração fica, né? Colocamos o carro entre os dez na classificação, e as expectativas de pontuar eram altas, mas teve os incidentes e tudo. Por mais que tenha recuperado as posições, acabamos não pontuando no campeonato. Mas, no geral, essa foi a estreia. Continuar trabalhando com a equipe em melhorar o carro e continuar com a cabeça erguida, tem muita corrida pela frente."
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-classificacao-prestes.webp",
+          "asset": "assets/bh2027-classificacao-prestes.webp",
+          "caption": "O Porsche #9 durante a classificação em Sakhir."
+        },
+        {
+          "type": "heading",
+          "text": "O potencial da KÜS"
+        },
+        {
+          "type": "p",
+          "text": "Rafael Monteiro — Apesar de sair do Bahrein sem pontuar, você conseguiu colocar o Porsche #9 entre os dez primeiros na classificação, um sinal encorajador para um estreante. Na sua avaliação, a KÜS já possui um carro capaz de disputar regularmente posições entre os dez primeiros ou ainda existe uma diferença significativa de desempenho em relação às equipes da frente?"
+        },
+        {
+          "type": "quote",
+          "text": "Carlos Prestes — Acho que existe ainda uma diferença. Senti que, com o Oeverhaus, o carro dele andava mais de reta, enquanto nós tirávamos a diferença na curva. Mas acho difícil dizer se é um carro para pontuar. Temos um longo caminho pela frente e não é uma corrida que nos dará essa certeza, obrigado!"
+        },
+        {
+          "type": "image",
+          "image": "assets/bh2027-corrida-carros-da-kus.webp",
+          "asset": "assets/bh2027-corrida-carros-da-kus.webp",
+          "caption": "Os Porsches da KÜS Team75 no GP do Bahrein."
+        },
+        {
+          "type": "heading",
+          "text": "Uma abordagem diferente em Bathurst"
+        },
+        {
+          "type": "p",
+          "text": "Rafael Monteiro — A próxima etapa será em Bathurst, um circuito extremamente exigente e pouco tolerante a erros. Depois de tudo que aconteceu no Bahrein, você pretende adotar uma postura mais conservadora nas próximas corridas ou manter a mesma intensidade nas disputas por posição?"
+        },
+        {
+          "type": "quote",
+          "text": "Carlos Prestes — Com certeza, quero chegar com o pé mais no chão em Bathurst. O circuito é muito difícil e técnico, vou querer adotar uma estratégia melhor."
+        },
+        {
+          "type": "p",
+          "text": "O assessor da KÜS encerrou a entrevista após a quarta resposta. O brasileiro segue para a Austrália sem pontos no campeonato, mas com a experiência de uma primeira corrida completa. A capacidade de transformar a velocidade demonstrada na classificação em resultados permanece uma questão em aberto. A próxima etapa está marcada para 7 de março."
+        },
+        {
+          "type": "p",
+          "text": "Entrevista editada apenas para clareza, ortografia e fluidez, preservando o sentido das declarações."
+        }
+      ]
+    },
     {
       "id": "PCWE-BH-2027-01",
       "date": "2027-02-21",
