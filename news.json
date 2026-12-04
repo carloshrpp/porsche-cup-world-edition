@@ -1,7 +1,422 @@
 {
   "season": 2027,
-  "revision": 7,
+  "revision": 8,
   "articles": [
+    {
+      "id": "PCWE-AU-2027-01",
+      "date": "2027-03-04",
+      "title": "Da areia à montanha: Bathurst coloca a hierarquia da PCWE à prova",
+      "subtitle": "Segunda etapa exige precisão e oferece um novo teste às dez equipes após a abertura em Sakhir.",
+      "category": "Análises",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [],
+      "teams": [],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst",
+        "Pré-GP"
+      ],
+      "image": "assets/au2027-pre-banner.webp",
+      "asset": "assets/au2027-pre-banner.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Porsche Cup World Edition chega à Austrália com uma pergunta em aberto: até que ponto a ordem competitiva vista no Bahrein se repetirá em Mount Panorama? A estreia terminou com dobradinha da Manthey, mas a mudança de circuito altera profundamente o tipo de desafio enfrentado pelos vinte pilotos."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-vista-aerea.webp",
+          "asset": "assets/au2027-pre-vista-aerea.webp",
+          "caption": "Vista aérea do complexo"
+        },
+        {
+          "type": "heading",
+          "text": "Uma corrida de 111,834 quilômetros"
+        },
+        {
+          "type": "p",
+          "text": "A prova de domingo, 7 de março, está prevista para as 14h locais, com 18 voltas no circuito de 6,213 km. Os dois treinos livres terão 30 minutos cada, seguidos de uma classificação de 15 minutos. Não há resultados disponíveis antes do início das atividades."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-montanha.webp",
+          "asset": "assets/au2027-pre-montanha.webp",
+          "caption": "Setor da montanha"
+        },
+        {
+          "type": "heading",
+          "text": "O preço de um erro"
+        },
+        {
+          "type": "p",
+          "text": "Na montanha, a proximidade das barreiras reduz a margem para corrigir uma trajetória. Já na Conrod Straight, a qualidade da saída de curva e a velocidade final assumem importância decisiva. O desafio é combinar estabilidade nas mudanças de direção com eficiência nas retas, sem comprometer a capacidade de completar a corrida."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-conrod.webp",
+          "asset": "assets/au2027-pre-conrod.webp",
+          "caption": "Conrod Straight"
+        },
+        {
+          "type": "p",
+          "text": "A Manthey chega com 45 pontos, à frente da Rutronik (27) e da Absolute (18). Com apenas uma etapa disputada, a classificação ainda é uma referência inicial, não uma previsão segura do resultado australiano."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-02",
+      "date": "2027-03-04",
+      "title": "Vettel encara Bathurst como novo teste de adaptação",
+      "subtitle": "Quarto colocado na estreia, piloto da Rutronik avalia o equilíbrio entre experiência e aprendizado.",
+      "category": "Entrevistas",
+      "author": "Markus Weber",
+      "authors": [],
+      "media": "Motorsport-Total",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Sebastian Vettel",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "Rutronik Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst",
+        "Pré-GP"
+      ],
+      "image": "assets/au2027-pre-vettel.webp",
+      "asset": "assets/au2027-pre-vettel.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sebastian Vettel iniciou a temporada com 12 pontos e um quarto lugar no Bahrein. O alemão saiu da sexta posição do grid e terminou pouco mais de meio segundo à frente de Alessandro Ghiretti. Em Bathurst, o tetracampeão enfrenta um desafio diferente, enquanto a Rutronik busca aproximar-se da Manthey."
+        },
+        {
+          "type": "heading",
+          "text": "Entrevista exclusiva"
+        },
+        {
+          "type": "p",
+          "text": "Markus Weber — O quarto lugar na estreia foi uma boa base. O que muda na Austrália?"
+        },
+        {
+          "type": "quote",
+          "text": "Sebastian Vettel — O resultado foi positivo, mas ainda estamos aprendendo muito sobre como extrair o máximo do carro. Aqui, é importante construir confiança aos poucos. Não faz sentido procurar o limite em todas as curvas logo na primeira sessão."
+        },
+        {
+          "type": "p",
+          "text": "Markus Weber — Quanto da sua experiência anterior ajuda em um circuito como este?"
+        },
+        {
+          "type": "quote",
+          "text": "Sebastian Vettel — A experiência ajuda a organizar o trabalho e entender quando é preciso ser paciente. Mas ela não substitui as voltas na pista. Cada carro tem suas próprias características e precisamos respeitar isso."
+        },
+        {
+          "type": "p",
+          "text": "Markus Weber — De Haan começou o campeonato no pódio. Como você vê essa referência dentro da equipe?"
+        },
+        {
+          "type": "quote",
+          "text": "Sebastian Vettel — É muito útil ter um companheiro rápido. Podemos comparar o que funciona para cada um e melhorar juntos. Naturalmente, quando chegamos à corrida, ambos queremos o melhor resultado possível."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-montanha.webp",
+          "asset": "assets/au2027-pre-montanha.webp",
+          "caption": "Setor da montanha"
+        },
+        {
+          "type": "p",
+          "text": "Markus Weber — O objetivo já é lutar pela vitória?"
+        },
+        {
+          "type": "quote",
+          "text": "Sebastian Vettel — Queremos ser competitivos, mas primeiro precisamos entender onde estamos. Uma boa classificação pode ajudar muito aqui. Prefiro falar de objetivos concretos depois de termos trabalhado na pista."
+        },
+        {
+          "type": "p",
+          "text": "A Rutronik soma 27 pontos após a abertura. A diferença de 18 para a Manthey torna o desempenho dos dois carros especialmente relevante para a disputa entre equipes."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-03",
+      "date": "2027-03-04",
+      "title": "Ten Voorde evita conclusões após vitória; Alonso destaca precisão",
+      "subtitle": "A dupla da Manthey chega à Austrália separada por sete pontos no campeonato.",
+      "category": "Paddock",
+      "author": "James Mitchell",
+      "authors": [],
+      "media": "Autosport",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Larry ten Voorde",
+        "Fernando Alonso",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Rutronik Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst",
+        "Pré-GP"
+      ],
+      "image": "assets/au2027-pre-ten-voorde.webp",
+      "asset": "assets/au2027-pre-ten-voorde.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Larry ten Voorde chega a Mount Panorama como líder do campeonato, com 26 pontos. Fernando Alonso, segundo colocado no Bahrein e autor da volta mais rápida, tem 19. Apesar do início dominante da Manthey, os dois adotaram um discurso cauteloso na coletiva de quinta-feira."
+        },
+        {
+          "type": "quote",
+          "text": "Acho muito cedo. Bathurst apresenta características completamente diferentes. Precisamos de mais corridas para entender onde cada equipe realmente está. — Larry ten Voorde"
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-alonso.webp",
+          "asset": "assets/au2027-pre-alonso.webp",
+          "caption": "Fernando Alonso na coletiva"
+        },
+        {
+          "type": "quote",
+          "text": "Aqui, a confiança é fundamental. A proximidade dos muros exige muita precisão. É um circuito onde um pequeno erro pode comprometer todo o fim de semana. — Fernando Alonso"
+        },
+        {
+          "type": "heading",
+          "text": "A ameaça da Rutronik"
+        },
+        {
+          "type": "p",
+          "text": "Robert de Haan, terceiro colocado no campeonato com 15 pontos, destacou o peso da posição de largada. No Bahrein, o neerlandês terminou a 7,031 segundos do vencedor; na Austrália, a dificuldade de ultrapassar na montanha poderá valorizar ainda mais a classificação."
+        },
+        {
+          "type": "quote",
+          "text": "Largar bem será muito importante. Existem poucas oportunidades seguras de ultrapassagem na montanha. É preciso saber escolher o momento certo para atacar. — Robert de Haan"
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-coletiva.webp",
+          "asset": "assets/au2027-pre-coletiva.webp",
+          "caption": "Coletiva oficial pré-GP"
+        },
+        {
+          "type": "p",
+          "text": "A disputa interna da Manthey é uma das referências esportivas do fim de semana, mas a competitividade de seus adversários só poderá ser medida após as primeiras sessões."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-04",
+      "date": "2027-03-04",
+      "title": "Absolute e Proton chegam à Austrália de olho na disputa pelo pódio",
+      "subtitle": "Ghiretti, Quaresmini, Oeverhaus e Schuring formaram um pelotão separado por pouco mais de dois segundos no Bahrein.",
+      "category": "Equipes",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Alessandro Ghiretti",
+        "Gianmarco Quaresmini",
+        "Theo Oeverhaus",
+        "Flynt Schuring",
+        "Ricardo Feller",
+        "Dorian Boccolacci",
+        "Sven Müller",
+        "Marvin Klein"
+      ],
+      "teams": [
+        "Absolute Racing",
+        "Proton Competition",
+        "Emil Frey Racing",
+        "Saintéloc Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst",
+        "Pré-GP"
+      ],
+      "image": "assets/au2027-pre-vista-aerea.webp",
+      "asset": "assets/au2027-pre-vista-aerea.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A atenção sobre a dobradinha da Manthey na abertura não deve esconder a disputa logo atrás dos quatro primeiros. Alessandro Ghiretti terminou em quinto, seguido de Gianmarco Quaresmini, Theo Oeverhaus e Flynt Schuring. Entre Ghiretti e Schuring, a diferença na bandeirada foi de apenas 2,015 segundos."
+        },
+        {
+          "type": "heading",
+          "text": "Dois carros na zona de pontos"
+        },
+        {
+          "type": "p",
+          "text": "Absolute e Proton foram, além de Manthey e Rutronik, as únicas equipes a pontuar com ambos os carros. A Absolute soma 18 pontos e a Proton, dez. Em Mount Panorama, a regularidade da dupla pode voltar a ser tão importante quanto um resultado individual de destaque."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-reta-principal.webp",
+          "asset": "assets/au2027-pre-reta-principal.webp",
+          "caption": "Reta principal e boxes"
+        },
+        {
+          "type": "heading",
+          "text": "Emil Frey e Saintéloc: margens pequenas"
+        },
+        {
+          "type": "p",
+          "text": "Ricardo Feller garantiu os dois pontos da Emil Frey, enquanto Dorian Boccolacci ficou fora da zona de pontuação. Na Saintéloc, Sven Müller assegurou o décimo lugar, apenas 0,694 segundo à frente de Marvin Klein. Essa diferença mostra como a disputa pela última posição pontuável pode ser decidida por detalhes."
+        },
+        {
+          "type": "p",
+          "text": "A segunda etapa oferece a oportunidade de transformar resultados isolados em desempenho coletivo. Não há, por enquanto, evidência suficiente para estabelecer favoritos definitivos nesse grupo."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-05",
+      "date": "2027-03-04",
+      "title": "Quatro equipes procuram os primeiros pontos da temporada",
+      "subtitle": "Dinamic, Herberth, Lionspeed e KÜS chegam a Mount Panorama sem pontuar na abertura.",
+      "category": "Análises",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Simone Iaquinta",
+        "Marco Giltrap",
+        "Callum Voisin",
+        "Stephen Jelley",
+        "Harri Jones",
+        "Tyler Maxson",
+        "Jaap van Lagen",
+        "Carlos Prestes"
+      ],
+      "teams": [
+        "Dinamic GT",
+        "Herberth Motorsport",
+        "Lionspeed GP",
+        "KÜS Team75 Bernhard"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst",
+        "Pré-GP"
+      ],
+      "image": "assets/au2027-pre-garagem-kus.webp",
+      "asset": "assets/au2027-pre-garagem-kus.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O grupo que saiu do Bahrein sem pontos reúne quatro equipes com desafios distintos. Simone Iaquinta foi o melhor representante da Dinamic em 12º, enquanto Callum Voisin liderou a Herberth em 14º. Para a Lionspeed, Harri Jones terminou em 18º e Tyler Maxson caiu para 19º após a penalidade homologada."
+        },
+        {
+          "type": "heading",
+          "text": "Oportunidades para as duplas"
+        },
+        {
+          "type": "p",
+          "text": "Marco Giltrap, Stephen Jelley e Jaap van Lagen também buscam melhorar seus resultados de estreia. A classificação em Bathurst pode ser particularmente importante para quem precisa avançar no pelotão sem se expor a disputas de alto risco na montanha."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-coletiva.webp",
+          "asset": "assets/au2027-pre-coletiva.webp",
+          "caption": "Coletiva oficial pré-GP"
+        },
+        {
+          "type": "p",
+          "text": "Na coletiva, Carlos Prestes colocou o top 10 como objetivo da KÜS e reconheceu a necessidade de equilibrar a tomada de riscos. A equipe ainda não possui pontos, e o desempenho de ambos os carros será importante para mudar esse cenário."
+        },
+        {
+          "type": "quote",
+          "text": "A gente está sempre em busca das pontuações, então terminando entre os 10 seria satisfatório. É um circuito difícil, uma corrida que não é fácil, vamos ver o que acontece. — Carlos Prestes"
+        },
+        {
+          "type": "p",
+          "text": "Nenhuma das quatro equipes precisa de uma vitória para iniciar a recuperação na tabela. Um primeiro ponto já mudaria a situação no campeonato, mas a oportunidade dependerá do ritmo e da execução durante o fim de semana."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-06",
+      "date": "2027-03-04",
+      "title": "Mount Panorama recebe as equipes para a segunda etapa",
+      "subtitle": "Preparativos nos boxes antecedem as primeiras atividades oficiais do fim de semana.",
+      "category": "Paddock",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [],
+      "teams": [
+        "Manthey Racing",
+        "KÜS Team75 Bernhard"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst",
+        "Pré-GP"
+      ],
+      "image": "assets/au2027-pre-garagem-manthey.webp",
+      "asset": "assets/au2027-pre-garagem-manthey.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "O complexo de Mount Panorama recebe o paddock da PCWE para a segunda etapa da temporada. A programação esportiva ainda não começou, e as garagens são o centro das atenções antes dos primeiros treinos livres."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-garagem-kus.webp",
+          "asset": "assets/au2027-pre-garagem-kus.webp",
+          "caption": "Preparação da KÜS"
+        },
+        {
+          "type": "p",
+          "text": "A preparação antecede um fim de semana em que a gestão de tempo de pista terá importância especial. Os pilotos terão duas sessões livres antes da classificação, oportunidade para construir referências de frenagem, avaliar o equilíbrio dos carros e se familiarizar com as exigências da montanha."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-pre-reta-principal.webp",
+          "asset": "assets/au2027-pre-reta-principal.webp",
+          "caption": "Reta principal e boxes"
+        },
+        {
+          "type": "p",
+          "text": "O público acompanhará a corrida de 18 voltas no domingo. Até a abertura das sessões, não há tempos oficiais ou resultados que permitam avaliar o desempenho das equipes na Austrália."
+        }
+      ]
+    },
     {
       "id": "PCWE-BH-2027-15",
       "date": "2027-02-21",

@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "revision": 7,
+  "revision": 8,
   "results": {
     "1": {
       "classificacao": {
@@ -736,6 +736,152 @@
   },
   "gallery": [
     {
+      "id": "au2027-pre-reta-principal",
+      "title": "Reta principal e boxes",
+      "url": "assets/au2027-pre-reta-principal.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [],
+      "team": "",
+      "preview": false,
+      "source": "Replay tratado por IA"
+    },
+    {
+      "id": "au2027-pre-ten-voorde",
+      "title": "Larry ten Voorde na coletiva",
+      "url": "assets/au2027-pre-ten-voorde.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [
+        "Larry ten Voorde"
+      ],
+      "team": "Manthey Racing",
+      "preview": false,
+      "source": "Ilustração gerada por IA"
+    },
+    {
+      "id": "au2027-pre-alonso",
+      "title": "Fernando Alonso na coletiva",
+      "url": "assets/au2027-pre-alonso.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [
+        "Fernando Alonso"
+      ],
+      "team": "Manthey Racing",
+      "preview": false,
+      "source": "Ilustração gerada por IA"
+    },
+    {
+      "id": "au2027-pre-vettel",
+      "title": "Sebastian Vettel em entrevista",
+      "url": "assets/au2027-pre-vettel.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [
+        "Sebastian Vettel"
+      ],
+      "team": "Rutronik Racing",
+      "preview": false,
+      "source": "Ilustração gerada por IA"
+    },
+    {
+      "id": "au2027-pre-vista-aerea",
+      "title": "Vista aérea do complexo",
+      "url": "assets/au2027-pre-vista-aerea.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [],
+      "team": "",
+      "preview": false,
+      "source": "Replay tratado por IA"
+    },
+    {
+      "id": "au2027-pre-coletiva",
+      "title": "Coletiva oficial pré-GP",
+      "url": "assets/au2027-pre-coletiva.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [
+        "Carlos Prestes",
+        "Fernando Alonso",
+        "Larry ten Voorde",
+        "Robert de Haan"
+      ],
+      "team": "",
+      "preview": false,
+      "source": "Ilustração gerada por IA"
+    },
+    {
+      "id": "au2027-pre-montanha",
+      "title": "Setor da montanha",
+      "url": "assets/au2027-pre-montanha.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [],
+      "team": "",
+      "preview": false,
+      "source": "Replay tratado por IA"
+    },
+    {
+      "id": "au2027-pre-garagem-kus",
+      "title": "Preparação da KÜS",
+      "url": "assets/au2027-pre-garagem-kus.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [
+        "Carlos Prestes",
+        "Jaap van Lagen"
+      ],
+      "team": "KÜS Team75 Bernhard",
+      "preview": false,
+      "source": "Ilustração gerada por IA"
+    },
+    {
+      "id": "au2027-pre-garagem-manthey",
+      "title": "Preparação da Manthey",
+      "url": "assets/au2027-pre-garagem-manthey.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [],
+      "team": "Manthey Racing",
+      "preview": false,
+      "source": "Ilustração gerada por IA"
+    },
+    {
+      "id": "au2027-pre-banner",
+      "title": "Mount Panorama ao entardecer",
+      "url": "assets/au2027-pre-banner.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [],
+      "team": "",
+      "preview": false,
+      "source": "Replay tratado por IA"
+    },
+    {
+      "id": "au2027-pre-conrod",
+      "title": "Conrod Straight",
+      "url": "assets/au2027-pre-conrod.webp",
+      "gp": 2,
+      "album": "gp-2",
+      "season": 2027,
+      "drivers": [],
+      "team": "",
+      "preview": false,
+      "source": "Replay tratado por IA"
+    },
+    {
       "id": "bh2027-gerar-podium",
       "title": "Cerimônias · Pódio do Bahrein",
       "url": "assets/bh2027-gerar-podium.webp",
@@ -1298,7 +1444,7 @@
       "07/03",
       "14:00",
       "Australia/Sydney",
-      ""
+      "assets/au2027-pre-banner.webp"
     ],
     [
       "Flórida",
