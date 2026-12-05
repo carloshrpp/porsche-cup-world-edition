@@ -1,7 +1,294 @@
 {
   "season": 2027,
-  "revision": 9,
+  "revision": 10,
   "articles": [
+    {
+      "id": "PCWE-AU-2027-07",
+      "date": "2027-03-07",
+      "title": "Ten Voorde vence em Bathurst e amplia liderança",
+      "subtitle": "Proton e Rutronik completam o pódio em uma prova de 18 voltas.",
+      "category": "Corridas",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Larry ten Voorde",
+        "Flynt Schuring",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "Manthey Racing",
+        "Proton Competition",
+        "Rutronik Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst"
+      ],
+      "image": "assets/au2027-race-voorde-linha-de-chegada.webp",
+      "asset": "assets/au2027-race-voorde-linha-de-chegada.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Larry ten Voorde conquistou sua segunda vitória consecutiva na temporada inaugural da PCWE. O piloto da Manthey completou as 18 voltas em 40:13.170, com Flynt Schuring a 7.319 segundos e Robert de Haan a 7.850."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-race-grid-largada.webp",
+          "asset": "assets/au2027-race-grid-largada.webp",
+          "caption": "Largada em Mount Panorama"
+        },
+        {
+          "type": "heading",
+          "text": "Três equipes no pódio"
+        },
+        {
+          "type": "p",
+          "text": "Schuring conquistou o primeiro pódio da Proton na temporada, enquanto De Haan repetiu o terceiro lugar do Bahrein. Fernando Alonso terminou em quarto, a 17.579 segundos do vencedor."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-race-schuring.webp",
+          "asset": "assets/au2027-race-schuring.webp",
+          "caption": "Schuring em ação"
+        },
+        {
+          "type": "p",
+          "text": "Sebastian Vettel e Alessandro Ghiretti avançaram na classificação após a aplicação de cinco segundos ao #9. Ricardo Feller, Marvin Klein e Callum Voisin completaram os dez primeiros."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-post-podium.webp",
+          "asset": "assets/au2027-post-podium.webp",
+          "caption": "Cerimônia do pódio"
+        },
+        {
+          "type": "p",
+          "text": "A Manthey segue à frente dos construtores. A próxima etapa será em Sebring, na Flórida."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-08",
+      "date": "2027-03-07",
+      "title": "Prestes conquista a pole em Mount Panorama",
+      "subtitle": "KÜS coloca o #9 na primeira posição; Ten Voorde larga ao lado.",
+      "category": "Classificação",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes",
+        "Larry ten Voorde",
+        "Robert de Haan"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard",
+        "Manthey Racing",
+        "Rutronik Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst"
+      ],
+      "image": "assets/au2027-qual-prestes-pole.webp",
+      "asset": "assets/au2027-qual-prestes-pole.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Carlos Prestes marcou 2:12.605 na última volta da classificação, superando Larry ten Voorde por 0.276 segundo. Robert de Haan foi terceiro, a 0.563."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-qual-ten-voorde-qualy.webp",
+          "asset": "assets/au2027-qual-ten-voorde-qualy.webp",
+          "caption": "Ten Voorde durante a classificação"
+        },
+        {
+          "type": "p",
+          "text": "Sebastian Vettel ficou em quarto, seguido por Flynt Schuring. Jaap van Lagen, companheiro de Prestes, classificou-se em 17º."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-qual-de-haan.webp",
+          "asset": "assets/au2027-qual-de-haan.webp",
+          "caption": "De Haan no circuito"
+        },
+        {
+          "type": "p",
+          "text": "A diferença entre primeiro e último foi de 3.685 segundos. O grid reunia vinte carros para a segunda etapa."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-09",
+      "date": "2027-03-07",
+      "title": "Proton conquista seu primeiro pódio",
+      "subtitle": "Schuring transforma a quinta posição no grid em segundo lugar.",
+      "category": "Análises",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Flynt Schuring",
+        "Robert de Haan",
+        "Theo Oeverhaus"
+      ],
+      "teams": [
+        "Proton Competition",
+        "Rutronik Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst"
+      ],
+      "image": "assets/au2027-post-schuring.webp",
+      "asset": "assets/au2027-post-schuring.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Flynt Schuring terminou a corrida a 7.319 segundos do vencedor, apenas 0.531 à frente de Robert de Haan. A segunda posição representa um avanço de três lugares em relação à classificação."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-qual-schuring.webp",
+          "asset": "assets/au2027-qual-schuring.webp",
+          "caption": "Schuring na classificação"
+        },
+        {
+          "type": "p",
+          "text": "O resultado rende 18 pontos ao piloto da Proton. Theo Oeverhaus terminou em 14º, enquanto a equipe passa a contar com 28 pontos no campeonato de construtores."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-post-de-haan.webp",
+          "asset": "assets/au2027-post-de-haan.webp",
+          "caption": "De Haan após a corrida"
+        },
+        {
+          "type": "p",
+          "text": "De Haan somou mais 15 pontos à campanha da Rutronik. Os dois pilotos terminam Bathurst com resultados importantes para a disputa entre as equipes."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-10",
+      "date": "2027-03-07",
+      "title": "Pole, volta rápida e punição marcam corrida do #9",
+      "subtitle": "Prestes assume responsabilidade após incidentes na montanha.",
+      "category": "Entrevistas",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Carlos Prestes"
+      ],
+      "teams": [
+        "KÜS Team75 Bernhard"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst"
+      ],
+      "image": "assets/au2027-post-prestes.webp",
+      "asset": "assets/au2027-post-prestes.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Após a pole, Carlos Prestes completou a corrida com a melhor volta, 2:13.018, registrada na 16ª passagem. O piloto recebeu cinco segundos por retorno inseguro à pista."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-race-briga-pelo-p1.webp",
+          "asset": "assets/au2027-race-briga-pelo-p1.webp",
+          "caption": "Disputa na frente do pelotão"
+        },
+        {
+          "type": "p",
+          "text": "Na entrevista pós-corrida, Prestes afirmou: “eu errei sim, foi imprudente da minha parte”. O piloto destacou a necessidade de aprender com os erros e melhorar a gestão de riscos."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-race-carlos-rodando.webp",
+          "asset": "assets/au2027-race-carlos-rodando.webp",
+          "caption": "Rodada do Porsche #9"
+        },
+        {
+          "type": "p",
+          "text": "A cronometragem acrescida da penalidade coloca o #9 a 30.143 segundos do vencedor. O resultado deixa a KÜS com seus primeiros pontos da temporada."
+        }
+      ]
+    },
+    {
+      "id": "PCWE-AU-2027-11",
+      "date": "2027-03-07",
+      "title": "Manthey celebra segunda vitória consecutiva",
+      "subtitle": "Equipe deixa a Austrália com o líder do campeonato.",
+      "category": "Equipes",
+      "author": "Redação PCWE",
+      "authors": [],
+      "media": "PCWE Media",
+      "format": "standard",
+      "preview": false,
+      "drivers": [
+        "Larry ten Voorde",
+        "Fernando Alonso"
+      ],
+      "teams": [
+        "Manthey Racing"
+      ],
+      "gps": [
+        2
+      ],
+      "tags": [
+        "Temporada 2027",
+        "Bathurst"
+      ],
+      "image": "assets/au2027-post-celebracao-da-vitoria-manthey-racing.webp",
+      "asset": "assets/au2027-post-celebracao-da-vitoria-manthey-racing.webp",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A Manthey Racing voltou a vencer com Larry ten Voorde. Fernando Alonso, quarto colocado, acrescentou 12 pontos ao resultado da equipe."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-race-voorde-na-reta.webp",
+          "asset": "assets/au2027-race-voorde-na-reta.webp",
+          "caption": "Porsche #25 na reta"
+        },
+        {
+          "type": "p",
+          "text": "Com 82 pontos após duas etapas, a Manthey lidera o campeonato de construtores. Ten Voorde soma 51 pontos na disputa individual."
+        },
+        {
+          "type": "image",
+          "image": "assets/au2027-race-pelotao-do-meio.webp",
+          "asset": "assets/au2027-race-pelotao-do-meio.webp",
+          "caption": "Disputas no pelotão intermediário"
+        }
+      ]
+    },
     {
       "id": "PCWE-AU-2027-01",
       "date": "2027-03-04",
